@@ -15,7 +15,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:52
     old "Learning new ways to say 'I love you,' [player]?"
-    new "¿Aprendiendo nuevas formas de decir \"te amo\", [player]?"
+    new "¿Aprendiendo nuevas formas de decir 'te quiero', [player]?"
 
     # game/script-windowreacts.rpy:52
     old "Learning a new language, [player]?"
@@ -67,7 +67,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:286
     old "I love you, [mas_get_player_nickname(exclude_names=['love', 'my love'])]."
-    new "Te amo, [mas_get_player_nickname(exclude_names=['love', 'my love'])]."
+    new "Te quiero, [mas_get_player_nickname(exclude_names=['love', 'my love'])]."
 
     # game/script-windowreacts.rpy:290
     old "See anything you want to share with me, [player]?"
@@ -83,7 +83,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:327
     old "Are you here to confess your love for me to the entire world, [player]?"
-    new "¿Has venido a confesarle tu amor por mí al mundo entero, [player]?"
+    new "¿Has venido a confesar tu amor por mí al mundo entero, [player]?"
 
     # game/script-windowreacts.rpy:327
     old "You're not spying on me, are you?\nAhaha, just kidding~"
@@ -95,7 +95,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:361
     old "So this is the place where it all started, huh?\nIt's...really quite something."
-    new "Así que aquí es donde empezó todo, ¿eh?\nEs... bastante peculiar."
+    new "Así que aquí es donde empezó todo, ¿eh?\nEs... algo muy especial."
 
     # game/script-windowreacts.rpy:361
     old "I hope you don't end up arguing with other Anons all day long, [player]."
@@ -115,11 +115,11 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:397
     old "This is a pretty interesting place...so many skilled people posting their work."
-    new "Este sitio es bastante interesante... hay muchos artistas con talento publicando sus obras."
+    new "Este sitio es bastante interesante... hay mucha gente con talento publicando su trabajo."
 
     # game/script-windowreacts.rpy:404
     old "This is a pretty interesting place...so many skilled people posting their work.\nAre you one of them, [player]?"
-    new "Este sitio es bastante interesante... hay muchos artistas con talento publicando sus obras.\n¿Eres un[end_letter_gender] de ellos, [player]?"
+    new "Este sitio es bastante interesante... hay mucha gente con talento publicando su trabajo.\n¿Eres un[end_letter_gender] de ellos, [player]?"
 
     # game/script-windowreacts.rpy:410
     old "Here to post your art of me, [player]?"
@@ -147,7 +147,7 @@ translate spanish strings:
 
     # game/script-windowreacts.rpy:483
     old "So you like anime and manga, [player]?"
-    new "Así que te gusta el anime y el manga, ¿eh, [player]?"
+    new "[player], así que te gusta el anime y el manga, ¿eh?"
 
     # game/script-windowreacts.rpy:511
     old "There's so much talent here!"
@@ -216,66 +216,4 @@ translate spanish strings:
     # game/script-windowreacts.rpy:651
     old "I can't wait to watch anime with you!~"
     new "¡Qué ganas tengo de ver anime contigo!"
-
-translate spanish strings:
-
-    # script-windowreacts.rpy:2
-    old "Pinterest"
-    new "Pinterest"
-
-    # script-windowreacts.rpy:35
-    old "Duolingo"
-    new "Duolingo"
-
-    # script-windowreacts.rpy:68
-    old "- Wikipedia"
-    new "- Wikipedia"
-
-    # script-windowreacts.rpy:119
-    old "^Virtual Piano"
-    new "^Piano Virtual"
-
-    # script-windowreacts.rpy:156
-    old "- YouTube"
-    new "- YouTube"
-
-    # script-windowreacts.rpy:236
-    old "MonikaModDev"
-    new "MonikaModDev"
-
-    # script-windowreacts.rpy:268
-    old "/ Twitter"
-    new "/ X"
-
-    # script-windowreacts.rpy:343
-    old "- 4chan"
-    new "- 4chan"
-
-    # script-windowreacts.rpy:378
-    old "- pixiv"
-    new "- pixiv"
-
-    # script-windowreacts.rpy:460
-    old "MyAnimeList"
-    new "MyAnimeList"
-
-    # script-windowreacts.rpy:494
-    old "DeviantArt"
-    new "DeviantArt"
-
-    # script-windowreacts.rpy:526
-    old "Netflix"
-    new "Netflix"
-
-    # script-windowreacts.rpy:559
-    old "- Twitch"
-    new "- Twitch"
-
-    # script-windowreacts.rpy:592
-    old "Google Docs|LibreOffice Writer|Microsoft Word"
-    new "Documentos de Google|LibreOffice Writer|Microsoft Word"
-
-    # script-windowreacts.rpy:102
-    old "'[wiki_article]'...\nSeems interesting, [player]."
-    new "'[wiki_article]'...\n[player], se ve interesante."
 

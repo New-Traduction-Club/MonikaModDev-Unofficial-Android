@@ -21,7 +21,7 @@ translate spanish mm_found_movie_904eb62f:
 translate spanish mm_found_movie_1224f3c7:
 
     # m 1hub "Get ready to start the film, I'll do the countdown!"
-    m 1hub "¡Prepárate para empezar la película, haré la cuenta atrás!"
+    m 1hub "Prepárate para empezar la película, ¡que haré la cuenta atrás!"
 
 # game/zz_monikamovie.rpy:244
 translate spanish mm_movie_resume_1045306a:
@@ -45,13 +45,13 @@ translate spanish mm_movie_resume_35439b6c:
 translate spanish movie_loop_7b54c2d5:
 
     # m 1eua "Just ended for me! Did you like it?"
-    m 1eua "¡Acaba de terminar para mí! ¿Te ha gustado?"
+    m 1eua "¡A mí se me acaba de terminar! ¿Te ha gustado?"
 
 # game/zz_monikamovie.rpy:271
 translate spanish movie_loop_da3e29ab:
 
     # m 1eua "Oh, okay! I will just wait for you then~"
-    m 1eua "¡Ah, vale! Entonces te espero."
+    m 1eua "¡Ah, vale! Pues te espero."
 
 # game/zz_monikamovie.rpy:294
 translate spanish mm_movie_pausefilm_4bb8bf03:
@@ -105,7 +105,7 @@ translate spanish mm_movie_repeattime_159463d9:
 translate spanish mm_movie_repeattime_59cdf076:
 
     # m 3eua "That's 'Hours:Minutes:Seconds.'"
-    m 3eua "Me refiero a Horas:Minutos:Segundos."
+    m 3eua "Me refiero a 'horas:minutos:segundos'."
 
 # game/zz_monikamovie.rpy:325
 translate spanish mm_movie_repeattime_a0aef037:

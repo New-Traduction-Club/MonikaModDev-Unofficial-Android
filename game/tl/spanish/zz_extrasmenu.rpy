@@ -21,7 +21,7 @@ translate spanish mas_extra_menu_firsttime_5f2b2c7d:
 translate spanish mas_extra_menu_firsttime_cdc4a4da:
 
     # m 1hua "Look forward to some neat things in this menu!"
-    m 1hua "¡Atent[end_letter_gender] a las cosas chulas que habrá en este menú!"
+    m 1hua "¡Estate atent[end_letter_gender] a las cosas chulas que habrá en este menú!"
 
 # game/zz_extrasmenu.rpy:162
 translate spanish mas_extra_menu_zoom_intro_bae8d6be:
@@ -39,7 +39,7 @@ translate spanish mas_extra_menu_zoom_intro_08492bea:
 translate spanish mas_extra_menu_zoom_out_first_time_d3589dd2:
 
     # m 1ttu "Can't sit up straight for long?"
-    m 1ttu "¿No puedes sentarte derech[end_letter_gender] mucho rato?"
+    m 1ttu "¿No puedes estar sentad[end_letter_gender] derech[end_letter_gender] mucho rato?"
 
 # game/zz_extrasmenu.rpy:210
 translate spanish mas_extra_menu_zoom_out_first_time_e75cb38e:
@@ -81,13 +81,13 @@ translate spanish mas_extra_menu_zoom_in_max_first_time_7d45d836:
 translate spanish mas_extra_menu_zoom_in_max_first_time_c01e0302:
 
     # m 6ekbfd "I feel..."
-    m 6ekbfd "Siento..."
+    m 6ekbfd "siento..."
 
 # game/zz_extrasmenu.rpy:225
 translate spanish mas_extra_menu_zoom_in_max_first_time_dd434783:
 
     # m 6hubfa "Warm..."
-    m 6hubfa "Calorcito..."
+    m 6hubfa "calorcito..."
 
 # game/zz_extrasmenu.rpy:233
 translate spanish mas_extra_menu_boop_intro_75d0b3d9:

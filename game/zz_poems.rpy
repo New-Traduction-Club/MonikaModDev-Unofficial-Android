@@ -12,6 +12,65 @@ style mas_monika_poem_text:
 init python in mas_poems:
     import store
     poem_map = dict()
+    poem_translations = dict()
+
+    class PoemTL(object):
+        def __init__(self, prompt=None, title=None, text=None):
+            self.prompt = prompt
+            self.title = title
+            self.text = text
+
+    def rg(lang, mapping):
+        poem_translations.setdefault(lang, dict()).update(mapping)
+
+    def _get_lang():
+        return store._preferences.language or store.persistent.language
+
+    def _get_poem_key(poem):
+        pid = getattr(poem, "poem_id", None)
+        if pid:
+            return pid
+
+        ddlc_map = (
+            ("poem_m1", "ddlc_m1"),
+            ("poem_m21", "ddlc_m21"),
+            ("poem_m2", "ddlc_m2"),
+            ("poem_m3", "ddlc_m3"),
+            ("poem_m4", "ddlc_m4"),
+        )
+        for attr, key in ddlc_map:
+            if getattr(store, attr, None) is poem:
+                return key
+        return None
+
+    def get_tl(poem):
+        lang = _get_lang()
+        if not lang:
+            return None
+        lang_map = poem_translations.get(lang)
+        if not lang_map:
+            return None
+        key = _get_poem_key(poem)
+        return lang_map.get(key) if key else None
+
+    def get_prompt(poem, fallback=None):
+        tl = get_tl(poem)
+        if tl is not None and tl.prompt is not None:
+            return store.renpy.substitute(tl.prompt, translate=False)
+        base = fallback if fallback is not None else getattr(poem, "prompt", "")
+        return store.renpy.substitute(base)
+
+    def get_title(poem):
+        tl = get_tl(poem)
+        if tl is not None and tl.title is not None:
+            return store.renpy.substitute(tl.title, translate=False)
+        return store.renpy.substitute(poem.title)
+
+    def get_text(poem):
+        tl = get_tl(poem)
+        if tl is not None and tl.text is not None:
+            return store.renpy.substitute(tl.text, translate=False)
+        return store.renpy.substitute(poem.text)
 
     poem_sort_key = lambda x:x.category
     poem_menu_sort_key = lambda x:x[1].category
@@ -111,7 +170,7 @@ init 11 python in mas_poems:
             A list of seen poems in the format for a mas gen scrollable menu
         """
         return sorted([
-            (poem.prompt, poem, False, False)
+            (get_prompt(poem), poem, False, False)
             for poem in poem_map.itervalues()
             if poem.is_seen()
         ], key=poem_menu_sort_key)
@@ -316,11 +375,11 @@ label monika_showpoem:
     python:
         #We'll store the base DDLC poems here
         poems_list = [
-            (__("Hole in Wall (Part 1)"), poem_m1, False, False),
-            (__("Hole in Wall (Part 2)"), poem_m21, False, False),
-            (__("Save Me"), poem_m2, False, False),
-            (__("The Lady Who Knows Everything"), poem_m3, False, False),
-            (__("Happy End"), poem_m4, False, False)
+            (mas_poems.get_prompt(poem_m1, __("Hole in Wall (Part 1)")), poem_m1, False, False),
+            (mas_poems.get_prompt(poem_m21, __("Hole in Wall (Part 2)")), poem_m21, False, False),
+            (mas_poems.get_prompt(poem_m2, __("Save Me")), poem_m2, False, False),
+            (mas_poems.get_prompt(poem_m3, __("The Lady Who Knows Everything")), poem_m3, False, False),
+            (mas_poems.get_prompt(poem_m4, __("Happy End")), poem_m4, False, False)
         ]
 
         ret_back = (__("Nevermind"), False, False, False, 20)

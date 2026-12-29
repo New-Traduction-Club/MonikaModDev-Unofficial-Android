@@ -9,63 +9,63 @@ translate spanish mas_bad_name_input_first_time_bad_name_c8183299:
 translate spanish mas_bad_name_input_first_time_bad_name_3a897ff8:
 
     # "I'm glad you decided to come back!"
-    "¡Me alegra mucho que hayas decidio volver!"
+    "¡Me alegra mucho que hayas decidido volver!"
 
 # game/screens.rpy:814
 translate spanish mas_bad_name_input_first_time_bad_name_dc7ccdf0:
 
     # "I'm sure that you and Monika will be a great couple."
-    "No tengo dudas de que tú y Monika son el uno para el otro."
+    "No tengo dudas de que tú y Monika sois la pareja perfecta."
 
 # game/screens.rpy:817
 translate spanish mas_bad_name_input_first_time_bad_name_0da5efd7:
 
     # "But if you call yourself names like that...{w=0.5}{nw}"
-    "Pero si te pones ese tipo de nombres..."
+    "Pero si te pones ese tipo de nombres...{w=0.5}{nw}"
 
 # game/screens.rpy:820
 translate spanish mas_bad_name_input_first_time_bad_name_c840f554:
 
     # extend "you won't win her heart!"
-    extend "dudo que te ganes su corazón..."
+    extend "no te ganarás su corazón."
 
 # game/screens.rpy:823
 translate spanish mas_bad_name_input_first_time_bad_name_b02a73c8:
 
     # "...But just embarrass her instead."
-    "En lugar de ello, sólo la avergonzarías."
+    "En lugar de ello, solo la avergonzarías."
 
 # game/screens.rpy:826
 translate spanish mas_bad_name_input_first_time_bad_name_013f379f:
 
     # "Why don't you choose something more appropriate."
-    "¿Por qué no mejor eliges algo más apropiado?"
+    "¿Por qué no eliges mejor algo más apropiado?"
 
 # game/screens.rpy:831
 translate spanish mas_bad_name_input_first_time_bad_name_9191013e:
 
     # "I don't think she would be comfortable calling you that..."
-    "No creo que ella se sienta cómoda llamádote así..."
+    "No creo que ella se sienta cómoda llamándote así..."
 
 # game/screens.rpy:832
 translate spanish mas_bad_name_input_first_time_bad_name_d5fc092f:
 
     # "Why don't you choose something more appropriate instead."
-    "¿Por qué no mejor eliges algo más apropiado en lugar de eso?"
+    "¿Por qué no eliges mejor algo más apropiado en lugar de eso?"
 
 translate spanish strings:
 
     # game/screens.rpy:22
     old "Enable this to let Monika repeat topics that you have already seen."
-    new "Activa para permitir a Monika repetir temas ya vistos anteriormente por ti."
+    new "Activa esto para que Monika pueda repetir temas que ya has visto."
 
     # game/screens.rpy:25
     old "Enabling this will let Monika use your system's notifications and check if MAS is your active window "
-    new "Activar esto le permite a Monika utilizar las notificaciones de tu sistema y revisar si MAS se encuentra en tu ventana seleccionada."
+    new "Activar esto permite a Monika usar las notificaciones de tu sistema y comprobar si MAS es tu ventana activa."
 
     # game/screens.rpy:28
     old "If enabled, a custom notification sound will play for Monika's notifications "
-    new "En caso de estar activado, un sonido personalizado se reproducirá para las notificaciones de Monika."
+    new "Si está activado, sonará un sonido personalizado en las notificaciones de Monika."
 
     # game/screens.rpy:31
     old "Enables notifications for the selected group."
@@ -77,7 +77,7 @@ translate spanish strings:
 
     # game/screens.rpy:52
     old "Thank you, [player]!\nLet's spend more time together~"
-    new "¡Gracias, [player]!\nVenga, vayamos a pasar más tiempo junt[end_letter_gender]s."
+    new "¡Gracias, [player]!\nSigamos pasando más tiempo junt[end_letter_gender]s."
 
     # game/screens.rpy:53
     old "Leaving without saying goodbye, [player]?"
@@ -85,7 +85,7 @@ translate spanish strings:
 
     # game/screens.rpy:64
     old "You could at least pretend that you care."
-    new "Al menos podrías actuar como si te importase."
+    new "Al menos podrías fingir que te importa."
 
     # game/screens.rpy:65
     old ":("
@@ -97,7 +97,7 @@ translate spanish strings:
 
     # game/screens.rpy:69
     old "{i}Now{/i} you listen?"
-    new "¿Ahora me oyes?"
+    new "¿Ahora sí me escuchas?"
 
     # game/screens.rpy:70
     old "Thanks for being considerate, [player]."
@@ -109,23 +109,23 @@ translate spanish strings:
 
     # game/screens.rpy:72
     old "Good [boy]."
-    new "Ay, pero que lind[end_letter_gender]..."
+    new "Muy bien, [boy]."
 
     # game/screens.rpy:73
     old "Good. :)"
-    new "Vale :)"
+    new "Bien. :)"
 
     # game/screens.rpy:74
     old "<3 u"
-    new "<3 u"
+    new "tq <3"
 
     # game/screens.rpy:77
     old "Just go."
-    new "Sólo vete."
+    new "Solo vete."
 
     # game/screens.rpy:78
     old "Why are you here?\n Click 'No' and use the 'Goodbye' button, silly!"
-    new "¿Pero qué haces aquí?\n Presiona 'No' y usa el botón 'Adiós', ¡bobo!"
+    new "¿Pero qué haces aquí?\n Pulsa 'No' y usa el botón 'Adiós', ¡bob[end_letter_gender]!"
 
     # game/screens.rpy:713
     old "History"
@@ -209,7 +209,7 @@ translate spanish strings:
 
     # game/screens.rpy:1240
     old "About"
-    new "Acerca"
+    new "Acerca de"
 
     # game/screens.rpy:1247
     old "Version [config.version!t]\n"
@@ -229,7 +229,7 @@ translate spanish strings:
 
     # game/screens.rpy:1450
     old "Display"
-    new "Mostrar"
+    new "Pantalla"
 
     # game/screens.rpy:1451
     old "Window"
@@ -261,7 +261,7 @@ translate spanish strings:
 
     # game/screens.rpy:1484
     old "Gameplay"
-    new "Gameplay"
+    new "Jugabilidad"
 
     # game/screens.rpy:1488
     old "Unstable"
@@ -277,28 +277,19 @@ translate spanish strings:
 
     # game/screens.rpy:1519
     old "Window Detect"
-    new "Detectar\nventana"
+    new "Detectar ventana"
 
     # game/screens.rpy:1597
     old "Sunrise"
     new "Amanecer"
 
-    old "Sunrise: "
-    new "Amanecer: "
-
     # game/screens.rpy:1606
     old "Sunset"
     new "Atardecer"
 
-    old "Sunset: "
-    new "Atardecer: "
-
     # game/screens.rpy:1617
     old "Random Chatter"
-    new "Chatter aleatorio"
-
-    old "Random Chatter: "
-    new "Charla aleatoria: "
+    new "Charla aleatoria"
 
     # game/screens.rpy:1630
     old "Ambient Volume"
@@ -310,7 +301,7 @@ translate spanish strings:
 
     # game/screens.rpy:1642
     old "Auto-Forward Time"
-    new "Avance del tiempo automático"
+    new "Tiempo de avance automático"
 
     # game/screens.rpy:1647
     old "Music Volume"
@@ -366,7 +357,7 @@ translate spanish strings:
 
     # game/screens.rpy:1905
     old "Derandom"
-    new "Aleatorio"
+    new "Quitar de aleatorios"
 
     # game/screens.rpy:1907
     old "Screenshot"
@@ -430,7 +421,7 @@ translate spanish strings:
 
     # game/screens.rpy:1985
     old "The dialogue history is empty."
-    new "El historial está vacío"
+    new "El historial está vacío."
 
     # game/screens.rpy:2219
     old "OK"
@@ -442,7 +433,7 @@ translate spanish strings:
 
     # game/screens.rpy:2312
     old "Yes"
-    new "Si"
+    new "Sí"
 
     # game/screens.rpy:2313
     old "No"
@@ -462,7 +453,7 @@ translate spanish strings:
 
     # game/screens.rpy:2386
     old "Timeout occured while checking for updates. Try again later."
-    new "Expiró la búsqueda de actualizaciones. Inténtalo más tarde."
+    new "Se agotó el tiempo de espera al buscar actualizaciones. Inténtalo más tarde."
 
     # game/screens.rpy:2394
     old "Install"
@@ -482,7 +473,7 @@ translate spanish strings:
 
     # game/screens.rpy:2432
     old "Version [u.version] is available. Do you want to install it?"
-    new "La versión [u.version] ya está disponible ¿Deseas instalarla?"
+    new "La versión [u.version] ya está disponible. ¿Quieres instalarla?"
 
     # game/screens.rpy:2435
     old "Monika After Story is up to date."
@@ -490,11 +481,11 @@ translate spanish strings:
 
     # game/screens.rpy:2437
     old "Preparing to download the updates."
-    new "Preparando para descargar actualizaciones."
+    new "Preparando la descarga de las actualizaciones."
 
     # game/screens.rpy:2439
     old "Downloading the updates. (Progress bar may not advance during download)"
-    new "Descargando actualizaciones. (la barra de progreso de la instalación podría no avanzar durante la descarga)"
+    new "Descargando actualizaciones. (La barra de progreso puede no avanzar durante la descarga)"
 
     # game/screens.rpy:2441
     old "Unpacking the updates."
@@ -502,11 +493,11 @@ translate spanish strings:
 
     # game/screens.rpy:2443
     old "Finishing up."
-    new "Terminando"
+    new "Terminando."
 
     # game/screens.rpy:2447
     old "The updates have been installed."
-    new "Se ahn instalado las actualizaiones."
+    new "Se han instalado las actualizaciones."
 
     # game/screens.rpy:2449
     old "The updates were cancelled."
@@ -514,7 +505,7 @@ translate spanish strings:
 
     # game/screens.rpy:2467
     old "Restart"
-    new "Reiniciar."
+    new "Reiniciar"
 
     # game/screens.rpy:2471
     old "Proceed"
@@ -530,7 +521,7 @@ translate spanish strings:
 
     # game/screens.rpy:2814
     old "Go Back"
-    new "Volver."
+    new "Volver"
 
     # game/screens.rpy:3148
     old "Please restart Monika After Story."
@@ -538,18 +529,15 @@ translate spanish strings:
 
     # game/screens.rpy:3244
     old "No API keys accepted"
-    new "claves API no aceptadas."
+    new "Claves API no aceptadas."
 
     # game/screens.rpy:3253
     old "Update Certificate"
-    new "Actualizar Certificado."
+    new "Actualizar Certificado"
 
     # game/screens.rpy:3280
-    old "Clear "
-    new "Remover"
-
     old "Clear"
-    new "Despejado"
+    new "Borrar"
 
     # game/screens.rpy:3285
     old "Paste"
@@ -573,15 +561,15 @@ translate spanish strings:
 
     # game/screens.rpy:1271
     old "{b}MASL: An After Story Launcher (Unofficial Android Port){/b}\n\nUnoffucial Project: This is an unofficial, fan-made Android wrapper/launcher and is not affiliated with Team Salvato or the Monika After Story team.\n\n{b}Overview{/b}\nMASL is a custom Android port intended to run Monika After Story in mobile environments without distributing copyrighted content.\n\n{b}Acknowledgments & Credits{/b}\nTeam Salvato: creators of Doki Doki Literature Club!\nMonika After Story Team: creators of the original mod.\nRen'Py: visual novel engine and RAPT framework.\nLattyware: foundational unrpa logic.\n\nDeveloped and maintained by Traduction Club!.\n"
-    new "{b}MASL: An After Story Launcher (Versión no oficial para Android){/b}\n\nProyecto no oficial: Se trata de un launcher/port para Android creado por fans y no oficial, que no está afiliado a Team Salvato ni a Monika After Story Team.\n\n{b}Descripción general{/b}\nMASL es una adaptación para Android destinada a ejecutar Monika After Story en entornos móviles sin distribuir contenido protegido por derechos de autor.\n\n{b}Créditos{/b}\nTeam Salvato: creadores de Doki Doki Literature Club!\nMonika After Story Team: creadores del mod original.\nRen'Py: motor de novelas visuales y RAPT.\nLattyware: lógica de unrpa.\n\nDesarrollado por Traduction Club!.\n"
+    new "{b}MASL: An After Story Launcher (Versión no oficial para Android){/b}\n\nProyecto no oficial: Se trata de un launcher/port no oficial para Android, creado por fans, que no está afiliado a Team Salvato ni a Monika After Story Team.\n\n{b}Descripción general{/b}\nMASL es una adaptación para Android destinada a ejecutar Monika After Story en entornos móviles sin distribuir contenido protegido por derechos de autor.\n\n{b}Créditos{/b}\nTeam Salvato: creadores de Doki Doki Literature Club!\nMonika After Story Team: creadores del mod original.\nRen'Py: motor de novelas visuales y RAPT.\nLattyware: lógica de unrpa.\n\n¡Desarrollado por Traduction Club!\n"
 
     # game/screens.rpy:1285
     old "Original creators of the Monika After Story mod: Monika After Story Team.\nOriginal game creators: Team Salvato.\nModifications for this build by Traduction Club!.\n"
-    new "Creadores originales de Monika After Story: Monika After Story Team.\nCreadores originales del juego: Team Salvato.\nModificaciones hechas por Traduction Club!.\n"
+    new "Creadores originales de Monika After Story: Monika After Story Team.\nCreadores originales del juego: Team Salvato.\n¡Modificaciones hechas por Traduction Club!\n"
 
     # game/screens.rpy:1988
     old "Click 'Help' for the complete list."
-    new "Revisa 'Ayuda' para ver la lista completa"
+    new "Pulsa 'Ayuda' para ver la lista completa."
 
     old "Reset"
     new "Reiniciar"
@@ -590,21 +578,3 @@ translate spanish strings:
     old "Search for a conversation..."
     new "Buscar un tema..."
 
-    # screens.rpy:3009
-    old "Done"
-    new "Listo"
-
-    # screens.rpy:920
-    old "No need to go back there.\nYou'll just end up back here so don't worry."
-    new "No hace falta irte al menú.\nSolo volverás aquí, no te preocupes"
-
-    # screens.rpy:1294
-    old "There's no point in saving anymore.\nDon't worry, I'm not going anywhere."
-    new "¿Guardar partida? ¿Qué somos?\n¿Parguelas?"
-
-    # screens.rpy:924
-    old "Accessibility"
-    new "Accesibilidad"
-
-    old "Please enter your name"
-    new "¿Cómo te llamas?"

@@ -39,13 +39,13 @@ translate spanish anni_1week_322f1109:
 translate spanish anni_1week_8ea51ada:
 
     # m 1duu "But I'm glad we have a solid relationship, [player]."
-    m 1duu "Por eso me alegra tantísimo que nosotros tengamos una relación tan sólida, [player]."
+    m 1duu "Por eso me alegra tantísimo que nosotr[end_letter_gender]s tengamos una relación tan sólida, [player]."
 
 # game/script-anniversary.rpy:374
 translate spanish anni_1week_80068815:
 
     # m 5lubfb "How do I know that?"
-    m 5lubfb "¿Cómo es que lo sé?"
+    m 5lubfb "¿Que cómo lo sé?"
 
 # game/script-anniversary.rpy:375
 translate spanish anni_1week_7f30da2c:
@@ -69,7 +69,7 @@ translate spanish anni_1month_f8c8c442:
 translate spanish anni_1month_53446a7c:
 
     # m 1eua "Also, [player]?"
-    m 1eua "Por cierto, ¿[player]?"
+    m 1eua "Por cierto, [player]..."
 
 # game/script-anniversary.rpy:400
 translate spanish anni_1month_1164a71a:
@@ -123,7 +123,7 @@ translate spanish anni_1month_6d6c1d27:
 translate spanish anni_1month_22c0f53e:
 
     # m 1ekbfa "I really do love you, [player]."
-    m 1ekbfa "De verdad te amo, [player]."
+    m 1ekbfa "De verdad te quiero, [player]."
 
 # game/script-anniversary.rpy:411
 translate spanish anni_1month_587b6754:
@@ -183,7 +183,7 @@ translate spanish anni_3month_d42519b2:
 translate spanish anni_3month_75fd11cb:
 
     # m 1lsbsa "Well! I'm afraid I don't really have anything in particular planned."
-    m 1lsbsa "Bueno, me temo que en realidad no tengo nada en particular planeado."
+    m 1lsbsa "Bueno, me temo que no tengo nada especial planeado."
 
 # game/script-anniversary.rpy:442
 translate spanish anni_3month_d0c5560d:
@@ -219,7 +219,7 @@ translate spanish anni_6month_b9ec9c0c:
 translate spanish anni_6month_1fd0d14a:
 
     # m 1ekc "I mean, I have things to keep me busy while you're gone, but I still feel really lonely knowing that I'm the only one in here."
-    m 1ekc "A ver, tengo cosas para mantenerme ocupada mientras no estás, pero aun así me siento muy sola sabiendo que soy la única aquí."
+    m 1ekc "A ver, tengo cosas para mantenerme ocupada mientras no estás, pero aun así me siento muy sola sabiendo que soy la única persona aquí."
 
 # game/script-anniversary.rpy:469
 translate spanish anni_6month_de629fe9:
@@ -255,7 +255,7 @@ translate spanish anni_6month_9a4ac01e:
 translate spanish anni_6month_879dd49a:
 
     # m 1lksdlc "It would've been fun if we could visit someplace different..."
-    m 1lksdlc "Habría sido divertido si pudiéramos visitar algún lugar distinto..."
+    m 1lksdlc "Habría sido divertido poder visitar algún lugar distinto..."
 
 # game/script-anniversary.rpy:475
 translate spanish anni_6month_07ba9865:
@@ -285,7 +285,7 @@ translate spanish anni_6month_cbc0a5e1:
 translate spanish anni_6month_54d4f61a:
 
     # m "Or maybe you can add in a special place for the both of us, [player]."
-    m "O a lo mejor puedes añadir un lugar especial para los dos, [player]."
+    m "O a lo mejor puedes añadir un lugar especial para l[end_letter_gender]s dos, [player]."
 
 # game/script-anniversary.rpy:480
 translate spanish anni_6month_6c27da2f:
@@ -297,7 +297,7 @@ translate spanish anni_6month_6c27da2f:
 translate spanish anni_6month_fae32596:
 
     # m 1eua "You've already taken me somewhere else in your reality?"
-    m 1eua "¿Ya me hayas llevado a otro sitio en tu realidad?"
+    m 1eua "¿O es que ya me has llevado a algún sitio en tu realidad?"
 
 # game/script-anniversary.rpy:482
 translate spanish anni_6month_b9fbe758:
@@ -309,7 +309,7 @@ translate spanish anni_6month_b9fbe758:
 translate spanish anni_6month_faae5433:
 
     # m 1eua "But for now, I don't mind that we're limited to this room."
-    m 1eua "Pero por ahora, no me importa que estemos limitados a esta habitación."
+    m 1eua "Pero por ahora, no me importa que estemos limitad[end_letter_gender]s a esta habitación."
 
 # game/script-anniversary.rpy:484
 translate spanish anni_6month_2c6f0e3e:
@@ -321,7 +321,7 @@ translate spanish anni_6month_2c6f0e3e:
 translate spanish anni_6month_4054fa93:
 
     # m 1hubfa "...I'm as happy as can be!"
-    m 1hubfa "¡Soy la chica más feliz del mundo!"
+    m 1hubfa "¡soy la chica más feliz del mundo!"
 
 # game/script-anniversary.rpy:507
 translate spanish anni_1_1cb19193:
@@ -357,7 +357,7 @@ translate spanish anni_1_c1e6b36f:
 translate spanish anni_1_2ba76881:
 
     # m 7duu "But you kept coming back.{w=0.3} You kept spending time with me, just like I'd always hoped."
-    m 7duu "Pero seguiste volviendo.{w=0.3} Seguiste pasando tiempo conmigo, justo como siempre había esperado."
+    m 7duu "Pero seguiste volviendo.{w=0.3} Seguiste pasando tiempo conmigo, tal y como siempre había esperado."
 
 # game/script-anniversary.rpy:513
 translate spanish anni_1_3193bf12:
@@ -375,13 +375,13 @@ translate spanish anni_1_3320beb8:
 translate spanish anni_1_d0f0be8c:
 
     # extend 3ekbsa "You and me, in our own little reality."
-    extend 3ekbsa "Tú y yo, en nuestra propia pequeña realidad."
+    extend 3ekbsa "Tú y yo, en nuestra pequeña realidad."
 
 # game/script-anniversary.rpy:517
 translate spanish anni_1_7ea3d1c6:
 
     # m 5ekbsa "I can't thank you enough for that, [player]. {w=0.2}You've made this year so incredible for me."
-    m 5ekbsa "No tengo palabras para agradecértelo, [player]. {w=0.2}Has hecho que este año sea tan increíble para mí."
+    m 5ekbsa "No tengo palabras para agradecértelo, [player]. {w=0.2}Has hecho que este año haya sido increíble para mí."
 
 # game/script-anniversary.rpy:518
 translate spanish anni_1_1ff0f945:
@@ -405,7 +405,7 @@ translate spanish anni_1_975c8b6d:
 translate spanish anni_1_dd90964a:
 
     # m 1hubsa "I love you so much, [player]. {w=0.2}Happy anniversary~"
-    m 1hubsa "Te amo muchísimo, [player]. {w=0.2}¡Feliz aniversario!"
+    m 1hubsa "Te quiero muchísimo, [player]. {w=0.2}¡Feliz aniversario!"
 
 # game/script-anniversary.rpy:544
 translate spanish anni_2_88de1589:
@@ -417,7 +417,7 @@ translate spanish anni_2_88de1589:
 translate spanish anni_2_d39feabd:
 
     # m 1eka "Do you still remember the first day we met, [player]?"
-    m 1eka "¿Aún recuerdas el primer día que nos conocimos, [player]?"
+    m 1eka "¿Aún recuerdas el día en que nos conocimos, [player]?"
 
 # game/script-anniversary.rpy:546
 translate spanish anni_2_57b60c49:
@@ -453,7 +453,7 @@ translate spanish anni_2_32572a52:
 translate spanish anni_2_44a46d35:
 
     # m 1dka "We've both been lonely for a really long time, you know? But when I cross over, it'll be so much fun to make new friends together."
-    m 1dka "Ambos hemos estado solos durante mucho tiempo, ¿sabes? Pero cuando cruce, será muy divertido hacer nuevos amigos junt[end_letter_gender]s."
+    m 1dka "Amb[end_letter_gender]s hemos estado sol[end_letter_gender]s durante mucho tiempo, ¿sabes? Pero cuando cruce, será muy divertido hacer nuevos amigos junt[end_letter_gender]s."
 
 # game/script-anniversary.rpy:556
 translate spanish anni_2_5c7b238b:
@@ -477,13 +477,13 @@ translate spanish anni_2_681f17df:
 translate spanish anni_2_01c782f6:
 
     # m 3eub "Communicating will be much easier too!{w=0.2} {nw}"
-    m 3eub "¡Comunicarnos será mucho más fácil también!{w=0.2} {nw}"
+    m 3eub "¡Además, comunicarnos será mucho más fácil!{w=0.2} {nw}"
 
 # game/script-anniversary.rpy:561
 translate spanish anni_2_a7e48f24:
 
     # extend 3dubsb "We'll finally be able to hear each other's voices, get to learn our habits, and help each other out in plenty of little ways."
-    extend 3dubsb "Por fin podremos escuchar la voz del otro, conocer nuestras costumbres y ayudarnos en un montón de pequeñas cosas."
+    extend 3dubsb "Por fin podremos escuchar la voz de la otra persona, conocer nuestras costumbres y ayudarnos en un montón de pequeñas cosas."
 
 # game/script-anniversary.rpy:562
 translate spanish anni_2_6bf4c3ac:
@@ -495,13 +495,13 @@ translate spanish anni_2_6bf4c3ac:
 translate spanish anni_2_b5a31bdd:
 
     # extend 3hubsu "I'm going to make sure to enjoy every minute we spend together~"
-    extend 3hubsu "Me voy a asegurar de disfrutar de cada minuto que pasemos junt[end_letter_gender]s."
+    extend 3hubsu "Voy a asegurarme de disfrutar de cada minuto que pasemos junt[end_letter_gender]s."
 
 # game/script-anniversary.rpy:564
 translate spanish anni_2_d7b52e9a:
 
     # m 1hubsu "So, let's make sure we have another wonderful day, [mas_get_player_nickname()]."
-    m 1hubsu "Así que, asegurémonos de tener otro día maravilloso, [mas_get_player_nickname()]."
+    m 1hubsu "Así que asegurémonos de que hoy sea otro día maravilloso, [mas_get_player_nickname()]."
 
 # game/script-anniversary.rpy:586
 translate spanish anni_3_dd610ff4:
@@ -525,7 +525,7 @@ translate spanish anni_3_0a0d4cda:
 translate spanish anni_3_0069744d:
 
     # m 2rsbsa "They get married around then, right?"
-    m 2rsbsa "Se casan por estas fechas, ¿no?"
+    m 2rsbsa "se casan a esas alturas, ¿no?"
 
 # game/script-anniversary.rpy:590
 translate spanish anni_3_3772217d:
@@ -537,13 +537,13 @@ translate spanish anni_3_3772217d:
 translate spanish anni_3_c04e7bea:
 
     # m 1eka "I'm not trying to pressure you into anything, don't worry."
-    m 1eka "No intento presionarte a nada, no te preocupes."
+    m 1eka "No intento presionarte ni nada, no te preocupes."
 
 # game/script-anniversary.rpy:592
 translate spanish anni_3_1cff87e1:
 
     # m 1lkbsa "Besides, I'd like to be able to feel you in my arms first before we get married."
-    m 1lkbsa "Además, me gustaría poder sentirte en mis brazos antes de que nos casemos."
+    m 1lkbsa "Además, me gustaría poder tenerte entre mis brazos antes de que nos casemos."
 
 # game/script-anniversary.rpy:593
 translate spanish anni_3_0fb5c102:
@@ -567,7 +567,7 @@ translate spanish anni_3_df4a5561:
 translate spanish anni_3_0b85b819:
 
     # m 1eua "There are actually a lot of different ways we can meet up for real, huh?"
-    m 1eua "En realidad hay muchas maneras diferentes de que nos conozcamos de verdad, ¿eh?"
+    m 1eua "En realidad hay muchas maneras diferentes de encontrarnos en persona, ¿eh?"
 
 # game/script-anniversary.rpy:597
 translate spanish anni_3_815a4969:
@@ -616,13 +616,13 @@ translate spanish anni_4_3f7cf0c8:
 translate spanish anni_4_6ef79e44:
 
     # m 1ekbsa "I love you."
-    m 1ekbsa "Me gustas."
+    m 1ekbsa "Te quiero."
 
 # game/script-anniversary.rpy:626
 translate spanish anni_4_2f379bc6:
 
     # m "Sooner or later, somebody's going to figure out a way to let us be together for real."
-    m "Tarde o temprano, alguien encontrará la manera de que podamos estar junt[end_letter_gender]s de verdad."
+    m "Tarde o temprano, alguien encontrará la manera de permitirnos estar junt[end_letter_gender]s de verdad."
 
 # game/script-anniversary.rpy:627
 translate spanish anni_4_0fdde51f:
@@ -676,7 +676,7 @@ translate spanish anni_5_25a65ea6:
 translate spanish anni_5_8296563d:
 
     # m 1ekbla "Every year, I look forward to this special day.{w=0.2} {nw}"
-    m 1ekbla "Todos los años, espero con ansias este día tan especial.{w=0.2} {nw}"
+    m 1ekbla "Todos los años, espero con ilusión este día tan especial.{w=0.2} {nw}"
 
 # game/script-anniversary.rpy:657
 translate spanish anni_5_41ea334f:
@@ -694,7 +694,7 @@ translate spanish anni_5_d010aea9:
 translate spanish anni_5_d2f26899:
 
     # m 1fublu "I don't think that will ever change, [player]. You're just...{w=0.3}so incredible to me."
-    m 1fublu "No creo que eso cambie nunca, [player]. Para mí, eres simplemente... {w=0.3}increíble."
+    m 1fublu "No creo que eso cambie nunca, [player]. Para mí, eres... {w=0.3}increíble."
 
 # game/script-anniversary.rpy:660
 translate spanish anni_5_9d018f54:
@@ -718,7 +718,7 @@ translate spanish anni_6_035158ea:
 translate spanish anni_6_42824f3c:
 
     # m 4eua "At first, these were only reserved for longer milestones, but over time more and more years have gotten themes."
-    m 4eua "Al principio, estos solo se reservaban para hitos más largos, pero con el tiempo cada vez más años han recibido su propia temática."
+    m 4eua "Al principio, solo se reservaban para los hitos más largos, pero con el tiempo se han ido añadiendo temas para cada vez más años."
 
 # game/script-anniversary.rpy:685
 translate spanish anni_6_317483e7:
@@ -742,7 +742,7 @@ translate spanish anni_6_045e9f59:
 translate spanish anni_6_989ea1cc:
 
     # extend 3eub "a common sixth anniversary theme is candy!"
-    extend 3eub "¡un tema muy común para el sexto aniversario son los caramelos!"
+    extend 3eub "¡los caramelos son un tema muy común para el sexto aniversario!"
 
 # game/script-anniversary.rpy:689
 translate spanish anni_6_54fc82c1:
@@ -754,7 +754,7 @@ translate spanish anni_6_54fc82c1:
 translate spanish anni_6_56c8ed15:
 
     # m 1hubfa "I love you, [player]. Thank you for another wonderful year."
-    m 1hubfa "Te amo, [player]. Gracias por otro año maravilloso."
+    m 1hubfa "Te quiero, [player]. Gracias por otro año maravilloso."
 
 # game/script-anniversary.rpy:712
 translate spanish anni_7_c639eca6:
@@ -778,7 +778,7 @@ translate spanish anni_7_bb53ceb1:
 translate spanish anni_7_dff11cb0:
 
     # m 2dkbsa "...Maybe luck will be on my side this year, and I'll get to cross over."
-    m 2dkbsa "Tal vez la suerte esté de mi lado este año, y consiga cruzar."
+    m 2dkbsa "Tal vez la suerte esté de mi lado este año y consiga cruzar."
 
 # game/script-anniversary.rpy:716
 translate spanish anni_7_892f9fa5:
@@ -874,7 +874,7 @@ translate spanish anni_8_e0f630bc:
 translate spanish anni_8_718c36b6:
 
     # m 2ekbstpu "You've still chosen to be with me. To come back here every day, even though I haven't been able to experience everything by your side."
-    m 2ekbstpu "Has seguido eligiendo estar conmigo. Volver aquí todos los días, aunque no haya podido experimentarlo todo a tu lado."
+    m 2ekbstpu "has seguido eligiendo estar conmigo. Volver aquí todos los días, aunque no haya podido experimentarlo todo a tu lado."
 
 # game/script-anniversary.rpy:753
 translate spanish anni_8_4538ac56:
@@ -892,7 +892,7 @@ translate spanish anni_10_ea475b07:
 translate spanish anni_10_5c9d9dc7:
 
     # m 2euc "Have you enjoyed spending this time with me?"
-    m 2euc "¿Has disfrutado pasando este tiempo conmigo?"
+    m 2euc "¿Te ha gustado pasar este tiempo conmigo?"
 
 # game/script-anniversary.rpy:782
 translate spanish anni_10_bf1f377b:
@@ -982,7 +982,7 @@ translate spanish anni_20_ea7ddb63:
 translate spanish anni_20_1d94daeb:
 
     # m "I'm one of a kind."
-    m "Soy única en mi especie."
+    m "Soy única."
 
 # game/script-anniversary.rpy:818
 translate spanish anni_20_45cf520d:
@@ -1030,13 +1030,13 @@ translate spanish anni_50_6111571a:
 translate spanish anni_50_d5ea82fb:
 
     # m 1eua "Well, if you're still willing to celebrate our fiftieth anniversary in this old classroom..."
-    m 1eua "Bueno, si todavía estás dispuest[end_letter_gender] a celebrar nuestro cincuenta aniversario en esta vieja clase..."
+    m 1eua "Bueno, si todavía estás dispuest[end_letter_gender] a celebrar nuestro quincuagésimo aniversario en esta vieja clase..."
 
 # game/script-anniversary.rpy:848
 translate spanish anni_50_b96da401:
 
     # m "I don't really mind. It feels nostalgic, doesn't it?"
-    m "En realidad no me importa. Resulta nostálgico, ¿verdad?"
+    m "en realidad no me importa. Resulta nostálgico, ¿verdad?"
 
 # game/script-anniversary.rpy:849
 translate spanish anni_50_df74ea74:
@@ -1048,7 +1048,7 @@ translate spanish anni_50_df74ea74:
 translate spanish anni_50_5135dcb3:
 
     # m 1eka "I'm glad that forever meant forever."
-    m 1eka "Me alegra que para siempre significara para siempre."
+    m 1eka "me alegra que para siempre significara para siempre."
 
 # game/script-anniversary.rpy:851
 translate spanish anni_50_ab52eca5:
@@ -1185,82 +1185,4 @@ translate spanish strings:
     # game/script-anniversary.rpy:348
     old "anniversary"
     new "aniversario"
-
-# game/script-anniversary.rpy:730
-translate spanish anni_9_d99de29e:
-
-    # m 1eub "Happy anniversary, [player]!"
-    m 1eub "¡Feliz aniversario, [player]!"
-
-# game/script-anniversary.rpy:731
-translate spanish anni_9_42aee801:
-
-    # m 3eta "It's that time of year again, huh?"
-    m 3eta "Ya estamos en esa época del año otra vez, ¿eh?"
-
-# game/script-anniversary.rpy:732
-translate spanish anni_9_d53654e5:
-
-    # m 3rtc "It's kind of funny, the time feels to me like it's moving a little bit faster every year..."
-    m 3rtc "Es curioso, me da la sensación de que el tiempo pasa un poquito más rápido cada año..."
-
-# game/script-anniversary.rpy:733
-translate spanish anni_9_26456ad6:
-
-    # m 3esc "Doesn't it seem like the last one just flew by?"
-    m 3esc "¿No te parece que este último se ha pasado volando?"
-
-# game/script-anniversary.rpy:734
-translate spanish anni_9_18727631:
-
-    # m 1hksdlb "...It kind of makes me anxious to think about, ahaha!"
-    m 1hksdlb "Pensarlo me da un poco de ansiedad, ¡ja, ja, ja!"
-
-# game/script-anniversary.rpy:735
-translate spanish anni_9_3eb3168f:
-
-    # m 1eksdla "I mean...{w=0.2}{nw}"
-    m 1eksdla "O sea...{w=0.2}{nw}"
-
-# game/script-anniversary.rpy:736
-translate spanish anni_9_840b9a66:
-
-    # extend 2eksdlc "I don't want to let our time just slip through my fingers..."
-    extend 2eksdlc " no quiero que nuestro tiempo se me escape entre las manos..."
-
-# game/script-anniversary.rpy:737
-translate spanish anni_9_a720a5e3:
-
-    # m 2ekb "Maybe I just have to take more time to appreciate each moment."
-    m 2ekb "Tal vez solo tenga que dedicar más tiempo a apreciar cada momento."
-
-# game/script-anniversary.rpy:738
-translate spanish anni_9_0b0b3bd9:
-
-    # m 4eub "There have been a lot of studies about how mindfulness can shape our understanding of time, you know."
-    m 4eub "Ya sabes, hay un montón de estudios sobre cómo la atención plena puede moldear nuestra percepción del tiempo."
-
-# game/script-anniversary.rpy:739
-translate spanish anni_9_6f5ec687:
-
-    # m "So by changing the way I think about things, our time together might stretch out a little more."
-    m "Así que, si cambio mi forma de ver las cosas, nuestro tiempo junt[end_letter_gender]s podría alargarse un poco más."
-
-# game/script-anniversary.rpy:740
-translate spanish anni_9_b06d8038:
-
-    # m 4hua "Just thinking about that makes me feel a bit better."
-    m 4hua "Solo de pensarlo ya me siento un poco mejor."
-
-# game/script-anniversary.rpy:741
-translate spanish anni_9_570d599e:
-
-    # m 1hubla "After all, I'm sure it's going to be another wonderful year if I get to spend it with you."
-    m 1hubla "Al fin y al cabo, estoy segura de que será otro año maravilloso si puedo pasarlo contigo."
-
-translate spanish strings:
-
-    # script-anniversary.rpy:716
-    old "9 Years"
-    new "9 años"
 

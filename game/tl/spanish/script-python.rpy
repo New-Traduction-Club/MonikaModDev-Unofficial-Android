@@ -27,25 +27,25 @@ translate spanish monika_ptod_tip000_c64646f0:
 translate spanish monika_ptod_tip001_98b3a7cc:
 
     # m 1esa "Python was created by Guido Van Rossum in the early '90s."
-    m 1esa "Python fue creado por Guido Van Rossum a principios de los 90."
+    m 1esa "Python fue creado por Guido van Rossum a principios de los 90."
 
 # game/script-python.rpy:166
 translate spanish monika_ptod_tip001_f484a722:
 
     # m "It is super versatile, so you can find it in web apps, embedded systems, Linux, and of course..."
-    m "Es superversátil, así que puedes encontrarlo en aplicaciones web, sistemas integrados, Linux y, por supuesto..."
+    m "Es superversátil, así que puedes encontrarlo en aplicaciones web, sistemas embebidos, Linux y, por supuesto..."
 
 # game/script-python.rpy:167
 translate spanish monika_ptod_tip001_381fd84b:
 
     # m 1hua "This mod!"
-    m 1hua "¡En este mod!"
+    m 1hua "¡en este mod!"
 
 # game/script-python.rpy:168
 translate spanish monika_ptod_tip001_a1a2cb4a:
 
     # m 1eua "DDLC uses a visual novel engine called Ren'Py,{w=0.1} which is built off of Python."
-    m 1eua "DDLC usa un motor de novelas visuales llamado Ren'Py,{w=0.1} que está desarrollado en Python."
+    m 1eua "DDLC usa un motor de novelas visuales llamado Ren'Py,{w=0.1} que está basado en Python."
 
 # game/script-python.rpy:169
 translate spanish monika_ptod_tip001_31457ec8:
@@ -135,7 +135,7 @@ translate spanish monika_ptod_tip002_aa828aaa:
 translate spanish monika_ptod_tip002_9a27b9db:
 
     # m 1eua "Integers are used to represent whole numbers; basically anything that isn't a decimal."
-    m 1eua "Los enteros se usan para representar números exactos sin decimales."
+    m 1eua "Los enteros se usan para representar números enteros; básicamente, cualquier número que no sea decimal."
 
 # game/script-python.rpy:228
 translate spanish monika_ptod_tip002_ade0b3e0:
@@ -213,7 +213,7 @@ translate spanish monika_ptod_tip002_caae874a:
 translate spanish monika_ptod_tip002_797d95d0:
 
     # m "Python uses a variety of other types as well, but I think these ones are enough for today."
-    m "Python usa otra variedad de tipos también, pero creo que con estos es suficiente por hoy."
+    m "Python también usa otros tipos, pero creo que con estos es suficiente por hoy."
 
 # game/script-python.rpy:271
 translate spanish monika_ptod_tip002_b43554c2:
@@ -231,7 +231,7 @@ translate spanish monika_ptod_tip003_e9115318:
 translate spanish monika_ptod_tip003_c8598e43:
 
     # m "Compiled languages require their code to be converted to a machine-readable format before being executed."
-    m "Los lenguajes compilados requieren que su código se convierta a un formato legible por la máquina antes de ser ejecutados."
+    m "Los lenguajes compilados requieren que su código se convierta a un formato legible por la máquina antes de ejecutarse."
 
 # game/script-python.rpy:298
 translate spanish monika_ptod_tip003_7646ee3d:
@@ -381,13 +381,13 @@ translate spanish monika_ptod_tip005_b7406974:
 translate spanish monika_ptod_tip005_a7584a77:
 
     # m 3eua "To check if a value is greater than or less than another value, use the greater-than (>) or less-than (<) signs, respectively."
-    m 3eua "Para comprobar si un valor es mayor o menor que otro, usa los signos mayor que (>) o menor que (<) respectivamente."
+    m 3eua "Para comprobar si un valor es mayor o menor que otro, usa los signos de mayor que (>) y de menor que (<), respectivamente."
 
 # game/script-python.rpy:446
 translate spanish monika_ptod_tip005_9da12a93:
 
     # m 3eub "Greater-than-or-equal-to (>=) and less-than-or-equal-to (<=) also have their own symbols, which,{w=0.1} unsurprisingly,{w=0.1} are just the greater-than and less-than signs with equal signs."
-    m 3eub "El mayor o igual que (>=) y el menor o igual que (<=) también tienen sus propios símbolos. Como te puedes imaginar, no son más que los signos de mayor y menor combinados con el de igual."
+    m 3eub "El mayor o igual que (>=) y el menor o igual que (<=) también tienen sus propios símbolos.{w=0.1} Como te puedes imaginar,{w=0.1} no son más que los signos de mayor y menor combinados con el de igual."
 
 # game/script-python.rpy:453
 translate spanish monika_ptod_tip005_6036f23c:
@@ -405,7 +405,7 @@ translate spanish monika_ptod_tip005_d5752c02:
 translate spanish monika_ptod_tip005_dd879535:
 
     # m 1eua "It's also possible to chain multiple comparison expressions together by using the keywords {b}and{/b} and {b}or{/b}. These are also known as {i}logical operators{/i}."
-    m 1eua "También es posible encadenar varias expresiones de comparación usando las palabras clave {b}and{/b} y {b}or{/b}, a los que se conoce como operadores lógicos."
+    m 1eua "También es posible encadenar varias expresiones de comparación usando las palabras clave {b}and{/b} y {b}or{/b}, conocidas como operadores lógicos."
 
 # game/script-python.rpy:457
 translate spanish monika_ptod_tip005_c2ce3117:
@@ -465,7 +465,7 @@ translate spanish monika_ptod_tip005_d79dc422:
 translate spanish monika_ptod_tip005_1967a689:
 
     # m "Since we immediately have at least one comparison evaluating to {b}False{/b}, it doesn't matter what the second comparison evaluates to."
-    m "Como tenemos de inmediato al menos una comparación que se evalúa como {b}False{/b}, no importa cuál sea el resultado de la segunda."
+    m "Como ya tenemos al menos una comparación que se evalúa como {b}False{/b}, no importa cuál sea el resultado de la segunda."
 
 # game/script-python.rpy:481
 translate spanish monika_ptod_tip005_7e7f5c99:
@@ -543,7 +543,7 @@ translate spanish monika_ptod_tip005_dff5baef:
 translate spanish monika_ptod_tip005_1e248dfa:
 
     # m "Since [val_a] is certainly not equal to [val_c], the second comparison also evaluates to {b}False{/b}."
-    m "Como resulta lógico que [val_a] no es igual a [val_c], la segunda comparación también se evalúa como {b}False{/b}."
+    m "Como es evidente que [val_a] no es igual a [val_c], la segunda comparación también se evalúa como {b}False{/b}."
 
 # game/script-python.rpy:513
 translate spanish monika_ptod_tip005_09e6dc9b:
@@ -573,7 +573,7 @@ translate spanish monika_ptod_tip005_8aae0f42:
 translate spanish monika_ptod_tip005_e5215b83:
 
     # m "Note that I'm using parentheses to group the comparisons together. The code in the parentheses is evaluated first, then the result of that comparison is inverted with {b}not{/b}."
-    m "Fíjate que uso paréntesis para agrupar las comparaciones. El código entre paréntesis se evalúa primero, y luego el resultado de esa comparación se invierte con {b}not{/b}."
+    m "Fíjate en que uso paréntesis para agrupar las comparaciones. El código entre paréntesis se evalúa primero, y luego el resultado de esa comparación se invierte con {b}not{/b}."
 
 # game/script-python.rpy:525
 translate spanish monika_ptod_tip005_e438f8d0:
@@ -633,7 +633,7 @@ translate spanish monika_ptod_tip005_b19bcd5d:
 translate spanish monika_ptod_tip005_6fe4657c:
 
     # m "The 'not' operator is applied to 'e', which inverts its {b}False{/b} value to {b}True{/b}."
-    m "El operador 'not' se aplica a 'e', lo cual invierte su valor {b}False{/b} a {b}True{/b}."
+    m "El operador 'not' se aplica a 'e', lo cual convierte su valor {b}False{/b} en {b}True{/b}."
 
 # game/script-python.rpy:550
 translate spanish monika_ptod_tip005_57fa0f17:
@@ -675,7 +675,7 @@ translate spanish monika_ptod_tip005_b43554c2:
 translate spanish monika_ptod_tip006_df283c73:
 
     # m 1eub "Now that you know about types, I can teach you about variables."
-    m 1eub "Ahora que sabes sobre los tipos, puedo enseñarte cosas sobre las variables."
+    m 1eub "Ahora que conoces los tipos, puedo enseñarte cosas sobre las variables."
 
 # game/script-python.rpy:597
 translate spanish monika_ptod_tip006_474ad471:
@@ -687,13 +687,13 @@ translate spanish monika_ptod_tip006_474ad471:
 translate spanish monika_ptod_tip006_df868d1e:
 
     # m "To create a variable, {w=0.1}{nw}"
-    m "Para crear una variable,{w=0.1}{nw}"
+    m "Para crear una variable, {w=0.1}{nw}"
 
 # game/script-python.rpy:604
 translate spanish monika_ptod_tip006_4a90ac68:
 
     # extend 3eua "you do '{b}symbol_name{/b} = {b}value{/b}', like this..."
-    extend 3eua "haces '{b}nombre_simbolo{/b} = {b}valor{/b}', así..."
+    extend 3eua "escribes '{b}nombre_simbolo{/b} = {b}valor{/b}', así..."
 
 # game/script-python.rpy:608
 translate spanish monika_ptod_tip006_08084383:
@@ -711,7 +711,7 @@ translate spanish monika_ptod_tip006_a833ab6c:
 translate spanish monika_ptod_tip006_59fb3cfe:
 
     # m 3eub "We can retrieve the value that we stored."
-    m 3eub "Podemos recuperar el valor que almacenamos."
+    m 3eub "podemos recuperar el valor que almacenamos."
 
 # game/script-python.rpy:615
 translate spanish monika_ptod_tip006_9981b4ba:
@@ -723,7 +723,7 @@ translate spanish monika_ptod_tip006_9981b4ba:
 translate spanish monika_ptod_tip006_96343da1:
 
     # m 1eub "That is called assignment, where we take whatever is on the left of the equals sign and point it to, or {i}assign{/i} it, the value of whatever is on the right."
-    m 1eub "A esto se le llama 'asignación'. Básicamente, cogemos lo que hay a la izquierda del signo igual y hacemos que apunte —o se lo asignamos— al valor que hay a la derecha."
+    m 1eub "A esto se le llama 'asignación'. Básicamente, cogemos lo que hay a la izquierda del signo igual y hacemos que apunte al valor que hay a la derecha, o lo que es lo mismo, se lo asignamos."
 
 # game/script-python.rpy:619
 translate spanish monika_ptod_tip006_5d7291eb:
@@ -795,7 +795,7 @@ translate spanish monika_ptod_tip006_fd013d6e:
 translate spanish monika_ptod_tip006_be007729:
 
     # m "We didn't have to explicitly say that those variables were integers because Python does dynamic typing."
-    m "No tuvimos que decir explícitamente que esas variables eran enteros porque Python tiene tipado dinámico."
+    m "No tuvimos que decir explícitamente que esas variables eran de tipo entero porque Python tiene tipado dinámico."
 
 # game/script-python.rpy:647
 translate spanish monika_ptod_tip006_3673c35e:
@@ -855,7 +855,7 @@ translate spanish monika_ptod_tip006_ee70e813:
 translate spanish monika_ptod_tip006_6b0cc034:
 
     # m "The symbol / value names are really only useful for hinting at how variables work under the hood, so don't feel bad if you didn't understand it all."
-    m "Estos conceptos de símbolo y valor solo sirven para entender cómo funcionan las variables por dentro, así que no te ralles si te ha costado un poco pillarlo."
+    m "Estos conceptos de símbolo y valor solo sirven para entender cómo funcionan las variables por dentro, así que no te rayes si te ha costado un poco pillarlo."
 
 # game/script-python.rpy:665
 translate spanish monika_ptod_tip006_30d731eb:
@@ -897,7 +897,7 @@ translate spanish monika_ptod_tip007_db0d7ca2:
 translate spanish monika_ptod_tip007_bad9ae19:
 
     # m 3eua "We can check how much memory our variable 'a_number' stores by borrowing a function from the {i}sys{/i} library."
-    m 3eua "Podemos comprobar cuánta memoria almacena nuestra variable 'a_number' tomando prestada una función de la librería {i}sys{/i}."
+    m 3eua "Podemos comprobar cuánta memoria ocupa nuestra variable 'a_number' tomando prestada una función de la librería {i}sys{/i}."
 
 # game/script-python.rpy:709
 translate spanish monika_ptod_tip007_0b18ca98:
@@ -921,7 +921,7 @@ translate spanish monika_ptod_tip007_ff26d7bd:
 translate spanish monika_ptod_tip008_f4cb0157:
 
     # m 1eua "Remember when I showed you how to make variables and assign them values?"
-    m 1eua "¿Recuerdas cuando te enseñé cómo hacer variables y asignarles valores?"
+    m 1eua "¿Recuerdas cuando te enseñé a crear variables y asignarles valores?"
 
 # game/script-python.rpy:743
 translate spanish monika_ptod_tip008_523af757:
@@ -939,7 +939,7 @@ translate spanish monika_ptod_tip008_c1612f9c:
 translate spanish monika_ptod_tip008_cd7134bf:
 
     # m 3eua "Here I made a variable called 'a' and assigned it an integer value of 10."
-    m 3eua "Aquí he hecho una variable llamada 'a' y le he asignado un valor entero de 10."
+    m 3eua "Aquí he creado una variable llamada 'a' y le he asignado un valor entero de 10."
 
 # game/script-python.rpy:751
 translate spanish monika_ptod_tip008_5c70abfb:
@@ -975,7 +975,7 @@ translate spanish monika_ptod_tip008_5e3c67ad:
 translate spanish monika_ptod_tip008_64a9ce78:
 
     # m "Code that Python can interpret into values directly are called {i}literals{/i}."
-    m "Al código que Python puede interpretar directamente como valores se le llama literales."
+    m "Al código que Python puede interpretar directamente como valores se le llama literal."
 
 # game/script-python.rpy:761
 translate spanish monika_ptod_tip008_a0dcd1ed:
@@ -1113,7 +1113,7 @@ translate spanish monika_ptod_tip009_78d077e3:
 translate spanish monika_ptod_tip009_05f24f8b:
 
     # m 3eub "A string with text, even if the text is only whitespace characters, has a truth value of {b}True{/b}."
-    m 3eub "Un {i}string{/i} con texto, incluso si el texto son solo espacios en blanco, tiene un valor de verdad {b}True{/b}."
+    m 3eub "Un {i}string{/i} con texto, incluso si el texto consiste solo en caracteres de espacio en blanco, tiene un valor de verdad {b}True{/b}."
 
 # game/script-python.rpy:861
 translate spanish monika_ptod_tip009_22d4c2e2:
@@ -1137,7 +1137,7 @@ translate spanish monika_ptod_tip009_8661fc42:
 translate spanish monika_ptod_tip009_5273e71f:
 
     # m 1eua "If we do comparisons with these values, the values are evaluated to their truth values before being applied in comparisons."
-    m 1eua "Si hacemos comparaciones con estos valores, se evalúan a sus valores de verdad antes de aplicarse en las comparaciones."
+    m 1eua "Si hacemos comparaciones con estos valores, se evalúan según su valor de verdad antes de aplicarse en las comparaciones."
 
 # game/script-python.rpy:870
 translate spanish monika_ptod_tip009_9ebe82de:

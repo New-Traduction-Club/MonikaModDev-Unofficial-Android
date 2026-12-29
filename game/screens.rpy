@@ -3143,7 +3143,7 @@ screen mas_generic_poem(_poem, paper="paper", _styletext="monika_text"):
         draggable True
         has vbox
         null height 40
-        text "{0}\n\n{1}".format(renpy.substitute(_poem.title), renpy.substitute(_poem.text)) style _styletext
+        text "{0}\n\n{1}".format(mas_poems.get_title(_poem), mas_poems.get_text(_poem)) style _styletext
         null height 100
     vbar value YScrollValue(viewport="vp") style "poem_vbar"
 

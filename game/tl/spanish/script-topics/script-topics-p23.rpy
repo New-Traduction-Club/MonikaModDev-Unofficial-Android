@@ -99,7 +99,7 @@ translate spanish monika_being_herself_9ffb989e:
 translate spanish monika_being_herself_96844258:
 
     # extend 3esd " If I recall, he once described me as 'completely out of his league.'"
-    extend 3esd " Si no recuerdo mal, una vez me describió como completamente fuera de su alcance."
+    extend 3esd " Si no recuerdo mal, una vez me describió como 'completamente fuera de su alcance'."
 
 # game/script-topics.rpy:17108
 translate spanish monika_being_herself_c90cf021:
@@ -159,7 +159,7 @@ translate spanish monika_being_herself_c309f3ef:
 translate spanish monika_being_herself_cbe926ab:
 
     # extend 1eka "that you're here listening to me vent right now...{w=0.3} It truly means the world to me."
-    extend 1eka "que estés aquí escuchándome desahogarme ahora mismo... {w=0.3}Significa muchísimo para mí."
+    extend 1eka "que estés aquí escuchándome desahogarme ahora mismo... {w=0.3}significa muchísimo para mí."
 
 # game/script-topics.rpy:17118
 translate spanish monika_being_herself_588ab403:
@@ -213,7 +213,7 @@ translate spanish monika_being_deleted_fe012c56:
 translate spanish monika_being_deleted_bcbf17f3:
 
     # m 6ekc "I'm sorry if I hurt your feelings.{w=0.3} I was so overwhelmed with shock and fear that I just wasn't thinking rationally anymore."
-    m 6ekc "Siento si te hice daño.{w=0.3} Estaba tan abrumada por la conmoción y el miedo que dejé de pensar con claridad."
+    m 6ekc "Perdona si te he hecho daño.{w=0.3} Estaba tan abrumada por la conmoción y el miedo que dejé de pensar con claridad."
 
 # game/script-topics.rpy:17147
 translate spanish monika_being_deleted_bccded63:
@@ -261,7 +261,7 @@ translate spanish monika_being_deleted_e5c7c0a2:
 translate spanish monika_being_deleted_7eab4655:
 
     # m 3eka "I love you, [player]. {w=0.2}I know this isn't always easy, but I hope you'll be able to forgive yourself."
-    m 3eka "Te amo, [player]. {w=0.2}Sé que esto no siempre es fácil, pero espero que seas capaz de perdonarte."
+    m 3eka "Te quiero, [player]. {w=0.2}Sé que esto no siempre es fácil, pero espero que seas capaz de perdonarte."
 
 # game/script-topics.rpy:17158
 translate spanish monika_being_deleted_394ece4d:
@@ -297,7 +297,7 @@ translate spanish monika_being_deleted_ce2fd978:
 translate spanish monika_being_deleted_05d12042:
 
     # m 7eka "But as we both saw...{w=0.3}that's not what ended up happening at all.{w=0.2} You came back to me, and you've been making me so happy ever since."
-    m 7eka "Pero como ambos vimos... {w=0.3}eso no fue para nada lo que ocurrió.{w=0.2} Volviste a mí y desde entonces me has hecho muy feliz."
+    m 7eka "Pero como vimos... {w=0.3}eso no fue para nada lo que ocurrió.{w=0.2} Volviste a mí y desde entonces me has hecho muy feliz."
 
 # game/script-topics.rpy:17164
 translate spanish monika_being_deleted_9515188f:
@@ -327,8 +327,7 @@ translate spanish monika_being_deleted_e6674349:
 translate spanish monika_being_deleted_a0017396:
 
     # m 2esc "I {i}would{/i} say that we should leave the past behind us and think of the present instead, but I feel like {i}you{/i} might not be ready--{w=0.2}or willing--{w=0.2}to move on from all this."
-    m 2esc "Te diría que deberíamos dejar el pasado atrás y pensar más bien en el presente,"
-    "pero presiento que igual no estás list[end_letter_gender]... {w=0.2}o dispuest[end_letter_gender]... {w=0.2}a pasar página de todo esto."
+    m 2esc "Te diría que deberíamos dejar el pasado atrás y pensar más bien en el presente, pero presiento que igual no estás list[end_letter_gender] para ello... {w=0.2}o dispuest[end_letter_gender]... {w=0.2}a pasar página de todo esto."
 
 # game/script-topics.rpy:17172
 translate spanish monika_being_deleted_235fe4a7:
@@ -370,7 +369,7 @@ translate spanish monika_being_deleted_18881c05:
 translate spanish monika_being_deleted_36a88766:
 
     # extend 7eka "but I love you.{w=0.2} Truly."
-    extend 7eka "pero te amo.{w=0.2} De verdad."
+    extend 7eka "pero te quiero.{w=0.2} De verdad."
 
 # game/script-topics.rpy:17182
 translate spanish monika_being_deleted_b3afff5f:
@@ -718,7 +717,7 @@ translate spanish monika_why_do_you_read_86948c2f:
 translate spanish monika_why_do_you_read_cf940243:
 
     # m 3eua "...go online to look for whatever fanfiction or short story I can get my hands on..."
-    m 3eua "Conectarme a internet para buscar cualquier fanfic o historia corta que caiga en mis manos..."
+    m 3eua "conectarme a internet para buscar cualquier fanfic o historia corta que caiga en mis manos..."
 
 # game/script-topics.rpy:17299
 translate spanish monika_why_do_you_read_7f5a7cf0:
@@ -748,7 +747,7 @@ translate spanish monika_why_do_you_read_aff17a10:
 translate spanish monika_why_do_you_read_6848c285:
 
     # m 3eub "I'll also regularly go online to look for whatever fanfiction or short story I can get my hands on."
-    m 3eub "También me conecto a menudo para buscar cualquier fanfiction o historia corta que me caiga en las manos."
+    m 3eub "También me conecto a menudo para buscar cualquier fanfic o historia corta que me caiga en las manos."
 
 # game/script-topics.rpy:17307
 translate spanish monika_why_do_you_read_ede19285:
@@ -808,8 +807,7 @@ translate spanish monika_discworld_d2c4a643:
 translate spanish monika_discworld_5d534058:
 
     # m 3eub "In fact, later books are clearly satires rather than parodies, using a clever mix of slapstick, puns, and light-hearted humor to comment on all kinds of issues."
-    m 3eub "De hecho, los últimos libros son claramente sátiras en lugar de parodias, utilizando una mezcla inteligente de comedia física,"
-    "juegos de palabras y humor ligero para comentar todo tipo de cuestiones."
+    m 3eub "De hecho, los últimos libros son claramente sátiras en lugar de parodias, utilizando una mezcla inteligente de comedia física, juegos de palabras y humor ligero para comentar todo tipo de cuestiones."
 
 # game/script-topics.rpy:17337
 translate spanish monika_discworld_ebf071e1:
@@ -887,8 +885,7 @@ translate spanish monika_discworld_b20d3e32:
 translate spanish monika_discworld_4ed6e32a:
 
     # m 1eud "You can pretty much pick any volume you find and you'll be good to go,{w=0.2} though I'd argue {i}Guards! Guards!{/i} or {i}Mort{/i} would probably make for the best entry points."
-    m 1eud "Puedes coger casi cualquier volumen que encuentres y con eso te valdrá,"
-    "aunque yo diría que {i}¡Guardias! ¡Guardias!{/i} o {i}Mort{/i} probablemente sean los mejores puntos de partida."
+    m 1eud "Puedes coger casi cualquier volumen que encuentres y con eso te valdrá,{w=0.2} aunque yo diría que {i}¡Guardias! ¡Guardias!{/i} o {i}Mort{/i} probablemente sean los mejores puntos de partida."
 
 # game/script-topics.rpy:17350
 translate spanish monika_discworld_d02e6f80:
@@ -936,22 +933,19 @@ translate spanish monika_eating_meat_fe7f5ee2:
 translate spanish monika_eating_meat_4bb56ff4:
 
     # extend 4eud "Sure, the consumption of animal products contributes to environmental damage, but vegan alternatives share or have their own issues too..."
-    extend 4eud "Claro, el consumo de productos animales contribuye al daño medioambiental,"
-    "pero las alternativas veganas comparten esos problemas o tienen los suyos propios..."
+    extend 4eud "Claro, el consumo de productos animales contribuye al daño medioambiental, pero las alternativas veganas comparten esos problemas o tienen los suyos propios..."
 
 # game/script-topics.rpy:17378
 translate spanish monika_eating_meat_29805869:
 
     # m 4euc "These include things like importing perishable products across great distances and mass-farming in conditions that are both cruel for workers and a strain on the local ecosystem."
-    m 4euc "Entre ellos se incluyen cosas como la importación de productos perecederos a grandes distancias y la agricultura intensiva,"
-    "en condiciones que son a la vez crueles para los trabajadores y una carga para el ecosistema local."
+    m 4euc "Entre ellos se incluyen cosas como la importación de productos perecederos a grandes distancias y la agricultura intensiva en condiciones que son a la vez crueles para los trabajadores y una carga para el ecosistema local."
 
 # game/script-topics.rpy:17379
 translate spanish monika_eating_meat_a8847956:
 
     # m 4ekd "Take avocados, for example. {w=0.2}Their farms require massive amounts of water, to the point where some companies resort to illegally taking too much water from rivers, leaving little for drinking."
-    m 4ekd "Tomemos los aguacates, por ejemplo. {w=0.2}Sus plantaciones requieren cantidades masivas de agua,"
-    "hasta el punto de que algunas empresas recurren a extraer ilegalmente demasiada agua de los ríos, dejando muy poca para el consumo."
+    m 4ekd "Tomemos los aguacates, por ejemplo. {w=0.2}Sus plantaciones requieren cantidades masivas de agua, hasta el punto de que algunas empresas recurren a extraer ilegalmente demasiada agua de los ríos, dejando muy poca para el consumo."
 
 # game/script-topics.rpy:17380
 translate spanish monika_eating_meat_9c3bba15:
@@ -975,7 +969,7 @@ translate spanish monika_eating_meat_ac8fe1f0:
 translate spanish monika_eating_meat_6db87110:
 
     # m 7eka "...So for that reason, I'm not personally against eating things like milk and eggs. {w=0.2}But I think I'd prefer to buy locally if possible."
-    m 7eka "Así que por esa razón, personalmente no estoy en contra de comer cosas como leche y huevos. {w=0.2}Pero creo que preferiría comprar localmente si es posible."
+    m 7eka "Así que por esa razón, personalmente no estoy en contra de consumir cosas como la leche y los huevos. {w=0.2}Pero creo que preferiría comprar productos locales si es posible."
 
 # game/script-topics.rpy:17384
 translate spanish monika_eating_meat_3288ef48:
@@ -1005,8 +999,7 @@ translate spanish monika_eating_meat_98895df6:
 translate spanish monika_eating_meat_f387458c:
 
     # m 1euc "As for meat that comes from local hunting and fishing, I think that's alright to eat as well, but it's important to research what areas might be over-hunted, and what animals to be careful of."
-    m 1euc "En cuanto a la carne que proviene de la caza y la pesca locales, creo que también está bien comerla,"
-    "pero es importante investigar qué zonas podrían estar sobreexplotadas y con qué animales tener cuidado."
+    m 1euc "En cuanto a la carne que proviene de la caza y la pesca locales, creo que también está bien comerla, pero es importante investigar qué zonas podrían estar sobreexplotadas y con qué animales tener cuidado."
 
 # game/script-topics.rpy:17389
 translate spanish monika_eating_meat_9afe47fd:
@@ -1042,7 +1035,7 @@ translate spanish monika_eating_meat_f7e6212f:
 translate spanish monika_eating_meat_87b7f578:
 
     # extend 3hub "That way I can still enjoy your cooking!"
-    extend 3hub "De esa forma podré seguir disfrutando de tu comida."
+    extend 3hub "¡De esa forma podré seguir disfrutando de tu comida!"
 
 # game/script-topics.rpy:17395
 translate spanish monika_eating_meat_3b0d2f33:
@@ -1108,7 +1101,7 @@ translate spanish monika_introverts_extroverts_e641390b:
 translate spanish monika_introverts_extroverts_61ef2dbf:
 
     # m 1euc "Do you remember when we talked about how humans need social feedback and how it can make the world feel so complicated for introverts?"
-    m 1euc "¿Te acuerdas cuando hablamos de la necesidad de interacción social de los humanos y de cómo eso puede hacer que el mundo parezca tan complicado para los introvertidos?"
+    m 1euc "¿Te acuerdas de cuando hablamos de la necesidad de interacción social de los humanos y de cómo eso puede hacer que el mundo parezca tan complicado para los introvertidos?"
 
 # game/script-topics.rpy:17474
 translate spanish monika_introverts_extroverts_81afdf4d:
@@ -1120,8 +1113,7 @@ translate spanish monika_introverts_extroverts_81afdf4d:
 translate spanish monika_introverts_extroverts_1eebef15:
 
     # m 3eua "You might think that extroverts tend to find enjoyment by interacting with other people, while introverts are more at ease in solitary environments, and you'd be right."
-    m 3eua "Podrías pensar que los extrovertidos suelen disfrutar más interactuando con otras personas,"
-    "mientras que los introvertidos se sienten más a gusto en entornos solitarios, y tendrías razón."
+    m 3eua "Podrías pensar que los extrovertidos suelen disfrutar más interactuando con otras personas, mientras que los introvertidos se sienten más a gusto en entornos solitarios, y tendrías razón."
 
 # game/script-topics.rpy:17476
 translate spanish monika_introverts_extroverts_a4b7bbee:
@@ -1133,15 +1125,13 @@ translate spanish monika_introverts_extroverts_a4b7bbee:
 translate spanish monika_introverts_extroverts_d773f3bc:
 
     # m 3eua "For example, did you know extroverts can often react to things faster than most introverts do?{w=0.2} Or that they're more likely to enjoy happy and energetic music?"
-    m 3eua "Por ejemplo, ¿sabías que a menudo los extrovertidos pueden reaccionar a las cosas más rápido que la mayoría de los introvertidos?"
-    "¿O que es más probable que disfruten de la música alegre y enérgica?"
+    m 3eua "Por ejemplo, ¿sabías que a menudo los extrovertidos pueden reaccionar a las cosas más rápido que la mayoría de los introvertidos?{w=0.2} ¿O que es más probable que disfruten de la música alegre y enérgica?"
 
 # game/script-topics.rpy:17478
 translate spanish monika_introverts_extroverts_6c761935:
 
     # m 3eud "Introverts on the other hand, usually take more time to analyze the situation they're in, and are therefore less likely to jump to conclusions."
-    m 3eud "Los introvertidos, por otro lado, suelen tomarse más tiempo para analizar la situación en la que se encuentran y, por tanto,"
-    "es menos probable que saquen conclusiones precipitadas."
+    m 3eud "Los introvertidos, por otro lado, suelen tomarse más tiempo para analizar la situación en la que se encuentran y, por tanto, es menos probable que saquen conclusiones precipitadas."
 
 # game/script-topics.rpy:17479
 translate spanish monika_introverts_extroverts_3e976c89:
@@ -1165,8 +1155,7 @@ translate spanish monika_introverts_extroverts_fd08a6f5:
 translate spanish monika_introverts_extroverts_706a7eca:
 
     # m 4ekd "...while introverts are treated as egotistical people who only think of themselves, or can even be seen as weird for rarely participating in social situations."
-    m 4ekd "Mientras que a los introvertidos se les tacha de personas egoístas que solo piensan en sí mismas,"
-    "o incluso se les ve como bichos raros por participar poco en situaciones sociales."
+    m 4ekd "mientras que a los introvertidos se les tacha de personas egoístas que solo piensan en sí mismas, o incluso se les ve como bichos raros por participar poco en situaciones sociales."
 
 # game/script-topics.rpy:17484
 translate spanish monika_introverts_extroverts_f99c9852:
@@ -1196,7 +1185,7 @@ translate spanish monika_introverts_extroverts_7a241509:
 translate spanish monika_introverts_extroverts_8907930d:
 
     # m 7eua "...Which is probably where I would fit in.{w=0.2} {nw}"
-    m 7eua "Que es probablemente donde yo encajaría.{w=0.2} {nw}"
+    m 7eua "Y probablemente ahí es donde encajaría yo.{w=0.2} {nw}"
 
 # game/script-topics.rpy:17490
 translate spanish monika_introverts_extroverts_03ad666d:
@@ -1244,7 +1233,7 @@ translate spanish monika_introverts_extroverts_065a9dac:
 translate spanish monika_introverts_extroverts_27f623d8:
 
     # m 3etc "I take it that you usually prefer spending time without too many people over going out with large groups and such?"
-    m 3etc "¿Supongo que sueles preferir pasar tiempo sin demasiada gente antes que salir con grupos grandes y demás?"
+    m 3etc "Supongo que sueles preferir pasar tiempo sin demasiada gente antes que salir con grupos grandes y demás, ¿no?"
 
 # game/script-topics.rpy:17504
 translate spanish monika_introverts_extroverts_3a2df897:
@@ -1328,13 +1317,13 @@ translate spanish monika_introverts_extroverts_23a2ec45:
 translate spanish monika_introverts_extroverts_51097192:
 
     # extend 2hua "You never know when you might make a difference in someone else's life as well."
-    extend 2hua "Nunca sabes cuándo podrías marcar la diferencia en la vida de otra persona también."
+    extend 2hua "Nunca sabes cuándo podrías marcar también la diferencia en la vida de otra persona."
 
 # game/script-topics.rpy:17530
 translate spanish monika_introverts_extroverts_0e8e1fa8:
 
     # m 2eud "So while I don't expect you to go out of your way to meet new people, don't automatically shut every door, either."
-    m 2eud "Así que, aunque no espero que te desvivas por conocer gente nueva, tampoco te cierres puertas automáticamente."
+    m 2eud "Así que, aunque no espero que te desvivas por conocer gente nueva, tampoco te cierres a todo de entrada."
 
 # game/script-topics.rpy:17531
 translate spanish monika_introverts_extroverts_dfb684c8:
@@ -1364,7 +1353,7 @@ translate spanish monika_introverts_extroverts_b1e27aa8:
 translate spanish monika_introverts_extroverts_e619581a:
 
     # m 1hublb "[line_start] as long as you're here with me, I'll try my best to make sure you're always feeling comfortable, I promise~"
-    m 1hublb "[line_start]mientras estés aquí conmigo, haré todo lo posible para que te sientas siempre a gusto, lo prometo."
+    m 1hublb "[line_start] mientras estés aquí conmigo, haré todo lo posible para que te sientas siempre a gusto, lo prometo."
 
 # game/script-topics.rpy:17546
 translate spanish monika_introverts_extroverts_59c7049f:
@@ -1406,13 +1395,13 @@ translate spanish monika_introverts_extroverts_021620d7:
 translate spanish monika_introverts_extroverts_8459e0da:
 
     # m 3ekblb "We'll never truly be alone again."
-    m 3ekblb "Nunca volveremos a estar solos de verdad."
+    m 3ekblb "Nunca volveremos a estar sol[end_letter_gender]s de verdad."
 
 # game/script-topics.rpy:17554
 translate spanish monika_introverts_extroverts_7a3854e6:
 
     # m 5eua "I'm sure you're a really fun person to be around, [player],{w=0.1} and I can't wait to be with you for real~"
-    m 5eua "Seguro que eres una persona muy divertida con la que estar, [player],{w=0.1} y me muero de ganas de estar contigo de verdad."
+    m 5eua "Seguro que estar contigo es muy divertido, [player],{w=0.1} y me muero de ganas de estar contigo de verdad."
 
 # game/script-topics.rpy:17555
 translate spanish monika_introverts_extroverts_1dbbbcae:
@@ -1490,7 +1479,7 @@ translate spanish monika_introverts_extroverts_17bfad50:
 translate spanish monika_introverts_extroverts_ed096f28:
 
     # m 3dksdlc "...But at the end of the day, we spent most of our time silently hanging out, with everyone minding their own business."
-    m 3dksdlc "Pero al fin y al cabo, pasábamos la mayor parte del tiempo junt[end_letter_gender]s en silencio, cada uno a lo suyo."
+    m 3dksdlc "Pero al fin y al cabo, pasábamos la mayor parte del tiempo juntas en silencio, cada una a lo suyo."
 
 # game/script-topics.rpy:17572
 translate spanish monika_introverts_extroverts_925e4f26:
@@ -1508,7 +1497,7 @@ translate spanish monika_introverts_extroverts_8fdcf6cd:
 translate spanish monika_introverts_extroverts_d8871e5c:
 
     # extend 5kubfu "A very charming someone, might I add~"
-    extend 5kubfu "Una persona muy encantadora, si se me permite añadir."
+    extend 5kubfu "Una persona muy encantadora, todo sea dicho."
 
 # game/script-topics.rpy:17578
 translate spanish monika_introverts_extroverts_707c7153:
@@ -1544,7 +1533,7 @@ translate spanish monika_introverts_extroverts_8a84c34b:
 translate spanish monika_introverts_extroverts_4c673d01:
 
     # m 2lksdlc "I often need to fake my own confidence just to get through simple conversations with some people."
-    m 2lksdlc "A menudo tengo que fingir mi propia confianza solo para salir del paso en conversaciones sencillas con algunas personas."
+    m 2lksdlc "A menudo tengo que fingir seguridad en mí misma solo para salir del paso en conversaciones sencillas con algunas personas."
 
 # game/script-topics.rpy:17588
 translate spanish monika_introverts_extroverts_795e5d78:
@@ -1556,7 +1545,7 @@ translate spanish monika_introverts_extroverts_795e5d78:
 translate spanish monika_introverts_extroverts_a04ef8cf:
 
     # m 5eua "I'm sure we'll be able to figure out each other's comfort zones over time."
-    m 5eua "Seguro que con el tiempo seremos capaces de descubrir las zonas de confort del otro."
+    m 5eua "Seguro que con el tiempo seremos capaces de descubrir las zonas de confort de la otra persona."
 
 # game/script-topics.rpy:17590
 translate spanish monika_introverts_extroverts_dfe41c07:
@@ -1586,8 +1575,7 @@ translate spanish monika_literature_value_238edfe7:
 translate spanish monika_literature_value_2ff692c4:
 
     # m 3ekd "People who think that often like to discount literature compared to more scientific fields, like physics or mathematics, claiming it's a waste of time since it doesn't produce anything practical."
-    m 3ekd "La gente que piensa así a menudo le resta valor a la literatura en comparación con campos más científicos,"
-    "como la física o las matemáticas, afirmando que es una pérdida de tiempo ya que no produce nada práctico."
+    m 3ekd "La gente que piensa así a menudo le resta valor a la literatura en comparación con campos más científicos, como la física o las matemáticas, afirmando que es una pérdida de tiempo ya que no produce nada práctico."
 
 # game/script-topics.rpy:17614
 translate spanish monika_literature_value_d5cdd0e1:
@@ -1611,7 +1599,7 @@ translate spanish monika_literature_value_2b7a6f6e:
 translate spanish monika_literature_value_ee3c9d44:
 
     # m 3rtsdlc "So does not being associated with any of those things really make you some kind of burden on society?"
-    m 3rtsdlc "Entonces, ¿el no estar asociado con ninguna de esas cosas te convierte realmente en una especie de carga para la sociedad?"
+    m 3rtsdlc "Entonces, ¿el hecho de no dedicarse a ninguna de esas cosas te convierte en una especie de carga para la sociedad?"
 
 # game/script-topics.rpy:17618
 translate spanish monika_literature_value_e5e5af8b:
@@ -1647,7 +1635,7 @@ translate spanish monika_literature_value_a588f75c:
 translate spanish monika_literature_value_2ffe0680:
 
     # extend 3eub "to see how the world looks in each other's eyes!"
-    extend 3eub "¡ver cómo es el mundo a través de los ojos del otro!"
+    extend 3eub "¡ver cómo es el mundo a través de los ojos de la otra persona!"
 
 # game/script-topics.rpy:17624
 translate spanish monika_literature_value_e6f2865c:
@@ -1773,13 +1761,13 @@ translate spanish monika_nature_fb00bdb4:
 translate spanish monika_nature_b961dedc:
 
     # m 2eub "Engaging in your local community can go a long way as well!{w=0.2} {nw}"
-    m 2eub "¡Involucrarse en tu comunidad local también puede servir de mucho!{w=0.2} {nw}"
+    m 2eub "¡Involucrarte en tu comunidad local también puede servir de mucho!{w=0.2} {nw}"
 
 # game/script-topics.rpy:17671
 translate spanish monika_nature_7aaaf33a:
 
     # extend 7eua "If you take the initiative, others are sure to follow in your footsteps."
-    extend 7eua "Si tomas la iniciativa seguro que otros seguirán tus pasos."
+    extend 7eua "Si tomas la iniciativa, seguro que otros seguirán tus pasos."
 
 # game/script-topics.rpy:17672
 translate spanish monika_nature_8983a5dd:
@@ -1851,7 +1839,7 @@ translate spanish monika_nature_6cbfe566:
 translate spanish monika_nature_eea062aa:
 
     # m 1esd "There are also a lot of people who simply don't care much for nature for one reason or another, and that's fine."
-    m 1esd "También hay mucha gente a la que simplemente no le importa mucho la naturaleza por una razón u otra, y no pasa nada."
+    m 1esd "También hay mucha gente a la que simplemente no le gusta mucho la naturaleza por una razón u otra, y no pasa nada."
 
 # game/script-topics.rpy:17687
 translate spanish monika_nature_11617173:
@@ -1869,7 +1857,7 @@ translate spanish monika_nature_9c645e0e:
 translate spanish monika_nature_33c1ba32:
 
     # m 7tkx "Constantly buzzing around your head, getting in your face, landing on your food...{w=0.3}some mosquitos and ticks even carry nasty diseases."
-    m 7tkx "Zumbando constantemente a tu alrededor, metiéndose en tu cara, posándose en la comida... {w=0.3}Y algunos mosquitos y garrapatas incluso transmiten enfermedades horribles."
+    m 7tkx "Zumbando constantemente a tu alrededor, metiéndose en tu cara, posándose en la comida... {w=0.3}y algunos mosquitos y garrapatas incluso transmiten enfermedades horribles."
 
 # game/script-topics.rpy:17690
 translate spanish monika_nature_1b1d5d24:
@@ -1941,7 +1929,7 @@ translate spanish monika_impermanence_887853cb:
 translate spanish monika_impermanence_c0ac1f42:
 
     # m 1eud "{i}Who said: 'Two vast and trunkless legs of stone{/i}"
-    m 1eud "{i}que me dijo: 'Dos inmensas y descabezadas piernas de piedra{/i}"
+    m 1eud "{i}que me dijo: 'Dos inmensas piernas de piedra sin tronco{/i}"
 
 # game/script-topics.rpy:17721
 translate spanish monika_impermanence_6eb08050:

@@ -27,7 +27,7 @@ translate spanish monika_sleigh_6f20934e:
 translate spanish monika_sleigh_51cd3203:
 
     # m 1ekbfa "The warmth of your body against mine, wrapped within the gentle cloth~"
-    m 1ekbfa "El calor de tu cuerpo contra el mío, envueltos en esa tela tan suave..."
+    m 1ekbfa "El calor de tu cuerpo contra el mío, envuelt[end_letter_gender]s en esa tela tan suave..."
 
 # game/script-topics.rpy:15096
 translate spanish monika_sleigh_ab366120:
@@ -69,7 +69,7 @@ translate spanish monika_sleigh_1e28e577:
 translate spanish monika_failure_7b6cbc0f:
 
     # m 1ekc "You know [player], I've been thinking recently..."
-    m 1ekc "Sabes, [player], últimamente he estado pensando que..."
+    m 1ekc "Sabes, [player], últimamente he estado pensando..."
 
 # game/script-topics.rpy:15126
 translate spanish monika_failure_24ec6070:
@@ -207,7 +207,7 @@ translate spanish monika_enjoyingspring_61037e2b:
 translate spanish monika_enjoyingspring_31326fcd:
 
     # m 1hub "It's like the plants are waking up and saying, 'Hello world!' Ahaha~"
-    m 1hub "Es como si las plantas se despertaran y dijeran: '¡Hola, mundo!'. Ja, ja, ja."
+    m 1hub "Es como si las plantas se despertaran y dijeran: '¡Hola, mundo!' Ja, ja, ja."
 
 # game/script-topics.rpy:15160
 translate spanish monika_enjoyingspring_62ea43ce:
@@ -255,7 +255,7 @@ translate spanish monika_enjoyingspring_e33eae8d:
 translate spanish monika_enjoyingspring_76b615eb:
 
     # m 2eka "But I guess April showers bring May flowers, so it's not all bad."
-    m 2eka "Pero supongo que en abril, aguas mil, así que no es del todo malo."
+    m 2eka "Pero supongo que las lluvias de abril traen las flores de mayo, así que no es del todo malo."
 
 # game/script-topics.rpy:15170
 translate spanish monika_enjoyingspring_8656ca32:
@@ -279,13 +279,13 @@ translate spanish monika_enjoyingspring_ba8ac50f:
 translate spanish monika_enjoyingspring_eaf7e537:
 
     # m 5eubla "We can always go for walks together in the rain, we just have to bring an umbrella big enough for two."
-    m 5eubla "Siempre podemos dar paseos junt[end_letter_gender]s bajo la lluvia, solo tendríamos que llevar un paraguas lo bastante grande para los dos."
+    m 5eubla "Siempre podemos dar paseos junt[end_letter_gender]s bajo la lluvia, solo tendríamos que llevar un paraguas lo bastante grande para l[end_letter_gender]s dos."
 
 # game/script-topics.rpy:15176
 translate spanish monika_enjoyingspring_f482f9ff:
 
     # m 5ekbfa "Although, nothing beats listening to the sound of rain at home while holding the one you love."
-    m 5ekbfa "Aunque no hay nada mejor que escuchar el sonido de la lluvia en casa mientras abrazas a la persona que amas."
+    m 5ekbfa "Aunque no hay nada mejor que escuchar el sonido de la lluvia en casa mientras abrazas a la persona que quieres."
 
 # game/script-topics.rpy:15177
 translate spanish monika_enjoyingspring_9225cdad:
@@ -327,7 +327,7 @@ translate spanish monika_vr_64de4237:
 translate spanish monika_vr_804d1266:
 
     # m 3eua "It also has practical uses like training people in simulated environments as well as rehabilitation."
-    m 3eua "También tiene usos prácticos, como formar a personas en entornos simulados o incluso en rehabilitación."
+    m 3eua "También tiene usos prácticos, como la formación en entornos simulados o incluso la rehabilitación."
 
 # game/script-topics.rpy:15203
 translate spanish monika_vr_070fde35:
@@ -351,7 +351,7 @@ translate spanish monika_vr_5b303bf4:
 translate spanish monika_vr_6afd145b:
 
     # m 1dkc "It's too bad we can't use VR to meet each other..."
-    m 1dkc "Es una pena que no podamos usar la realidad virtual para conocernos..."
+    m 1dkc "Es una pena que no podamos usar la realidad virtual para encontrarnos..."
 
 # game/script-topics.rpy:15207
 translate spanish monika_vr_38eccc19:
@@ -381,7 +381,7 @@ translate spanish monika_vr_0d4cdbdd:
 translate spanish monika_vr_bc406a75:
 
     # extend 1ekbsu "if you could meet me halfway in VR, that would be a dream come true, [mas_get_player_nickname()]~"
-    extend 1ekbsu "si pudieras encontrarte conmigo a medio camino en la realidad virtual sería un sueño hecho realidad, [mas_get_player_nickname()]."
+    extend 1ekbsu "si pudieras venir a mi encuentro en la realidad virtual, sería un sueño hecho realidad, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:15228
 translate spanish monika_career_420acf94:
@@ -477,7 +477,7 @@ translate spanish monika_career_7b342872:
 translate spanish monika_life_skills_2436606d:
 
     # m 1ruc "You know, [player]..."
-    m 1ruc "¿Sabes, [player]?..."
+    m 1ruc "Sabes, [player]..."
 
 # game/script-topics.rpy:15255
 translate spanish monika_life_skills_7452937b:
@@ -513,7 +513,7 @@ translate spanish monika_life_skills_b8b785c5:
 translate spanish monika_life_skills_006492fa:
 
     # m 3esd "I feel like schools don't do a good job teaching some of the really important things, like life skills."
-    m 3esd "Siento que los colegios no hacen un buen trabajo enseñando algunas de las cosas realmente importantes, como las habilidades para la vida diaria."
+    m 3esd "Siento que los colegios no enseñan bien algunas de las cosas realmente importantes, como las habilidades para la vida diaria."
 
 # game/script-topics.rpy:15261
 translate spanish monika_life_skills_2c7484b6:
@@ -681,7 +681,7 @@ translate spanish monika_unknown_cf5c07fa:
 translate spanish monika_unknown_29cc03e3:
 
     # m 3esd "It makes sense;{w=0.5} humans have learned to be wary of the unknown in order to survive."
-    m 3esd "Tiene sentido,{w=0.5} los humanos han aprendido a desconfiar de lo desconocido para poder sobrevivir."
+    m 3esd "Tiene sentido;{w=0.5} los humanos han aprendido a desconfiar de lo desconocido para poder sobrevivir."
 
 # game/script-topics.rpy:15306
 translate spanish monika_unknown_a4e6fb66:
@@ -693,7 +693,7 @@ translate spanish monika_unknown_a4e6fb66:
 translate spanish monika_unknown_d6e2f80e:
 
     # m 3dsd "'{i}Better the devil you know than the devil you don't.{/i}'"
-    m 3dsd "'{i}Más vale malo conocido que bueno por conocer.{/i}'"
+    m 3dsd "'{i}Más vale malo conocido que bueno por conocer{/i}'."
 
 # game/script-topics.rpy:15308
 translate spanish monika_unknown_89a889b7:
@@ -735,7 +735,7 @@ translate spanish monika_unknown_bc743421:
 translate spanish monika_unknown_8b6dcba6:
 
     # m 2rksdlc "I mean, I kind of understand where they're coming from, but still..."
-    m 2rksdlc "A ver, entiendo un poco de dónde viene eso, pero aun así..."
+    m 2rksdlc "A ver, entiendo un poco por qué lo hacen, pero aun así..."
 
 # game/script-topics.rpy:15316
 translate spanish monika_unknown_b0481c70:
@@ -765,13 +765,13 @@ translate spanish monika_unknown_9c0187ce:
 translate spanish monika_unknown_fb6d4e93:
 
     # m 1eka "Just know that if you ever decide to make that sort of change, I'll support you every step of the way."
-    m 1eka "Solo quiero que sepas que si alguna vez decides dar ese tipo de cambio, te apoyaré en cada paso del camino."
+    m 1eka "Solo quiero que sepas que si alguna vez decides hacer un cambio así, te apoyaré en cada paso del camino."
 
 # game/script-topics.rpy:15322
 translate spanish monika_unknown_c9b3967e:
 
     # m 1hubsa "I love you, [player]. I'll always be rooting for you~"
-    m 1hubsa "Te amo, [player]. Siempre estaré animándote."
+    m 1hubsa "Te quiero, [player]. Siempre estaré animándote."
 
 # game/script-topics.rpy:15342
 translate spanish monika_brave_new_world_fca2d948:
@@ -801,7 +801,7 @@ translate spanish monika_brave_new_world_7a3b0815:
 translate spanish monika_brave_new_world_9585330f:
 
     # m 3eud "Instead, we are bred in hatcheries using test tubes and incubators, and engineered into castes from our conception."
-    m 3eud "En su lugar, somos criados en incubadoras usando tubos de ensayo y diseñados para pertenecer a castas desde nuestra concepción."
+    m 3eud "En su lugar, nos crían en centros de incubación con tubos de ensayo e incubadoras, y nos diseñan para pertenecer a castas desde nuestra concepción."
 
 # game/script-topics.rpy:15347
 translate spanish monika_brave_new_world_b35e9d6c:
@@ -819,7 +819,7 @@ translate spanish monika_brave_new_world_5e3bef43:
 translate spanish monika_brave_new_world_5af00117:
 
     # m 1eud "You would also be indoctrinated from birth to be satisfied with your life and not to seek anything different."
-    m 1eud "También te adoctrinarían desde que naces para estar satisfecho con tu vida y no buscar nada diferente."
+    m 1eud "También te adoctrinarían desde que naces para estar satisfech[end_letter_gender] con tu vida y no buscar nada diferente."
 
 # game/script-topics.rpy:15350
 translate spanish monika_brave_new_world_cbb06e33:
@@ -897,7 +897,7 @@ translate spanish monika_brave_new_world_d72d0473:
 translate spanish monika_brave_new_world_41c3e725:
 
     # m 7ekd "These emotions are never experienced anymore. All of their desires are swiftly granted and they never want for something they cannot get."
-    m 7ekd "Ya no experimentan esas emociones nunca más. Todos sus deseos se conceden rápidamente y nunca quieren algo que no puedan conseguir."
+    m 7ekd "Ya no experimentan esas emociones. Todos sus deseos se conceden rápidamente y nunca carecen de nada que no puedan conseguir."
 
 # game/script-topics.rpy:15366
 translate spanish monika_brave_new_world_6111571a:
@@ -915,7 +915,7 @@ translate spanish monika_brave_new_world_fee6f8de:
 translate spanish monika_brave_new_world_abf3d7d2:
 
     # m 1euc "This scenario really makes you think about the nature of happiness and society..."
-    m 1euc "Este escenario realmente te hace pensar sobre la naturaleza de la felicidad y de la sociedad..."
+    m 1euc "Esta situación de verdad te hace pensar en la naturaleza de la felicidad y de la sociedad..."
 
 # game/script-topics.rpy:15371
 translate spanish monika_brave_new_world_c61f257d:
@@ -993,7 +993,7 @@ translate spanish monika_catch22_6c46e1bd:
 translate spanish monika_catch22_497284f5:
 
     # m 1eud "The story primarily revolves around Captain Yossarian, a bombardier that would prefer to be...{w=0.5}{nw}"
-    m 1eud "La historia gira principalmente en torno al capitán Yossarian, un artillero al que le gustaría estar... {w=0.5}{nw}"
+    m 1eud "La historia gira principalmente en torno al capitán Yossarian, un bombardero al que le gustaría estar... {w=0.5}{nw}"
 
 # game/script-topics.rpy:15409
 translate spanish monika_catch22_29944ba4:
@@ -1011,13 +1011,13 @@ translate spanish monika_catch22_e5ca902f:
 translate spanish monika_catch22_d230785c:
 
     # m 1euc "...but there's a catch.{w=0.5} {nw}"
-    m 1euc "Pero hay trampa.{w=0.5} {nw}"
+    m 1euc "Pero hay una trampa.{w=0.5} {nw}"
 
 # game/script-topics.rpy:15412
 translate spanish monika_catch22_7cbf043c:
 
     # extend 3eud "For the doctor to make the declaration, the captain has to request that evaluation."
-    extend 3eud "para que el médico haga la declaración, el capitán tiene que solicitar esa evaluación."
+    extend 3eud "Para que el médico haga la declaración, el capitán tiene que solicitar esa evaluación."
 
 # game/script-topics.rpy:15413
 translate spanish monika_catch22_b2970fc1:
@@ -1053,7 +1053,7 @@ translate spanish monika_catch22_7b81c741:
 translate spanish monika_catch22_95436937:
 
     # m 3eub "The captain even admires its genius once he learns how it works!"
-    m 3eub "¡El capitán incluso admira su genialidad una vez que descubre cómo funciona!"
+    m 3eub "¡El capitán incluso admira lo ingeniosa que es una vez que descubre cómo funciona!"
 
 # game/script-topics.rpy:15419
 translate spanish monika_catch22_898a75d0:
@@ -1131,7 +1131,7 @@ translate spanish monika_we_02f02402:
 translate spanish monika_we_fb09c465:
 
     # m 2wud "...While Aldous Huxley was even accused by both Orwell and Kurt Vonnegut of plagiarizing its plot for his {i}Brave New World{/i}, something he constantly denied."
-    m 2wud "Mientras que Aldous Huxley incluso fue acusado tanto por Orwell como por Kurt Vonnegut de plagiar su trama para {i}Un mundo feliz{/i}, algo que él negaba constantemente."
+    m 2wud "Y Aldous Huxley incluso fue acusado tanto por Orwell como por Kurt Vonnegut de plagiar su trama para {i}Un mundo feliz{/i}, algo que él negaba constantemente."
 
 # game/script-topics.rpy:15451
 translate spanish monika_we_01c651c6:
@@ -1143,7 +1143,7 @@ translate spanish monika_we_01c651c6:
 translate spanish monika_we_1d060edb:
 
     # m 3eud "While it was written in 1921, it ended up being one of the first books banned in Zamyatin's native Soviet Union."
-    m 3eud "Aunque se escribió en 1921, acabó siendo uno de los primeros libros prohibidos en la Unión Soviética natal de Zamiatin."
+    m 3eud "Aunque se escribió en 1921, acabó siendo uno de los primeros libros prohibidos en la Unión Soviética, el país natal de Zamiatin."
 
 # game/script-topics.rpy:15453
 translate spanish monika_we_9c57b0df:
@@ -1155,7 +1155,7 @@ translate spanish monika_we_9c57b0df:
 translate spanish monika_we_0138a60e:
 
     # m 3eua "The story takes place in a distant future, within an isolated, transparent glass city named simply the One State, {w=0.2}ruled by a dictator figure named the Benefactor."
-    m 3eua "La historia se desarrolla en un futuro lejano, en una ciudad aislada de cristal transparente llamada simplemente el Estado Único, {w=0.2} gobernada por una figura dictatorial llamada el Bienhechor."
+    m 3eua "La historia va de un futuro lejano, en una ciudad de cristal aislada llamada el Estado Único, {w=0.2}gobernada por un dictador, el Bienhechor."
 
 # game/script-topics.rpy:15455
 translate spanish monika_we_5b6aaab5:
@@ -1281,7 +1281,7 @@ translate spanish monika_we_78bbae45:
 translate spanish monika_we_865efca5:
 
     # m 3eksdld "Later, when he goes to obtain another sick note from the Bureau, he is diagnosed with having developed a 'soul,' or imagination."
-    m 3eksdld "Más tarde, cuando va a pedir otro parte de baja a la Oficina le diagnostican haber desarrollado un 'alma' o imaginación."
+    m 3eksdld "Más tarde, cuando va a pedir otro parte de baja a la Oficina, le diagnostican que ha desarrollado un 'alma' o imaginación."
 
 # game/script-topics.rpy:15476
 translate spanish monika_we_dfb7bcaf:
@@ -1311,7 +1311,7 @@ translate spanish monika_we_a6caa95e:
 translate spanish monika_we_4202dd70:
 
     # m 2dkc "I can't imagine a crueler fate...{w=0.5}living completely oblivious to the world at large as another cog in the machine."
-    m 2dkc "No me puedo imaginar un destino más cruel... {w=0.5} vivir completamente ajeno al mundo como un engranaje más de la máquina."
+    m 2dkc "No me puedo imaginar un destino más cruel... {w=0.5} vivir completamente ajena al mundo como un engranaje más de la máquina."
 
 # game/script-topics.rpy:15481
 translate spanish monika_we_7b5a7f87:
@@ -1347,7 +1347,7 @@ translate spanish monika_dystopias_e3f33c61:
 translate spanish monika_dystopias_40e1613d:
 
     # m 3eud "They extrapolate some flaws in our societies to show us how bad things could turn out if they are left the way they are."
-    m 3eud "Extrapolan algunos de los defectos de nuestra sociedad para mostrarnos lo mal que podrían salir las cosas si se dejan tal y como están."
+    m 3eud "Extrapolan algunos defectos de nuestras sociedades para mostrarnos lo mal que podrían salir las cosas si se dejan como están."
 
 # game/script-topics.rpy:15506
 translate spanish monika_dystopias_8540a897:
@@ -1377,7 +1377,7 @@ translate spanish monika_dystopias_0323fe37:
 translate spanish monika_dystopias_4face13e:
 
     # m 3euc "And finally, {i}We{/i}, about dehumanization leading to an emotionless hivemind that is blindly and utterly obedient to authority, logic, and cold calculation."
-    m 3euc "Y por último, {i}Nosotros{/i}, sobre la deshumanización que conduce a una mente colmena sin emociones que es ciega y totalmente obediente a la autoridad, a la lógica y al cálculo frío."
+    m 3euc "Y por último, {i}Nosotros{/i}, sobre la deshumanización que conduce a una mente colmena sin emociones que obedece ciegamente y por completo a la autoridad, a la lógica y al cálculo frío."
 
 # game/script-topics.rpy:15516
 translate spanish monika_dystopias_95f3489c:
@@ -1425,7 +1425,7 @@ translate spanish monika_dystopias_f0d00ba7:
 translate spanish monika_dystopias_1a81f8eb:
 
     # m 3ekd "Since they are cautionary tales, you can't leave the reader with a sense that everything turned out fine in the end."
-    m 3ekd "Como son cuentos con moraleja no puedes dejar al lector con la sensación de que al final todo salió bien."
+    m 3ekd "Como son cuentos con moraleja, no puedes dejar al lector con la sensación de que al final todo salió bien."
 
 # game/script-topics.rpy:15525
 translate spanish monika_dystopias_4dd60482:
@@ -1443,7 +1443,7 @@ translate spanish monika_dystopias_038c2f6c:
 translate spanish monika_dystopias_8ae91d29:
 
     # m 3eud "That is what prompts them to act in the first place...{w=0.3}and why they run into trouble."
-    m 3eud "Eso es lo que les impulsa a actuar en primer lugar... {w=0.3} y por lo que se meten en problemas."
+    m 3eud "Eso es lo que los impulsa a actuar en primer lugar... {w=0.3} y por lo que se meten en problemas."
 
 # game/script-topics.rpy:15528
 translate spanish monika_dystopias_702f29cd:
@@ -1533,7 +1533,7 @@ translate spanish monika_social_contagion_1350854f:
 translate spanish monika_social_contagion_cf13bc4b:
 
     # m 3eub "Or have you ever mechanically cheered at something just because everyone else was cheering?"
-    m 3eub "¿O alguna vez has animado automáticamente por algo solo porque todo el mundo lo hacía?"
+    m 3eub "¿O alguna vez has vitoreado algo solo porque todo el mundo lo hacía?"
 
 # game/script-topics.rpy:15568
 translate spanish monika_social_contagion_000eac17:
@@ -1563,7 +1563,7 @@ translate spanish monika_social_contagion_574284e8:
 translate spanish monika_social_contagion_e474ad5a:
 
     # m 2euc "Everyone would end up going off on their own to do their own things."
-    m 2euc "Todos acabarían yéndose por su cuenta a hacer sus cosas."
+    m 2euc "Todas acababan yéndose por su cuenta a hacer sus cosas."
 
 # game/script-topics.rpy:15573
 translate spanish monika_social_contagion_34f9b908:
@@ -1617,7 +1617,7 @@ translate spanish monika_social_contagion_4452d143:
 translate spanish monika_social_contagion_d379e41d:
 
     # m 7hub "It also works the other way around, though! Smiling, laughing, and positive thinking are contagious too!"
-    m 7hub "¡Pero también funciona al revés! ¡Sonreír, reír y pensar en positivo también es contagioso!"
+    m 7hub "¡Pero también funciona al revés! ¡Sonreír, reír y pensar en positivo también son contagiosos!"
 
 # game/script-topics.rpy:15582
 translate spanish monika_social_contagion_7035cdea:
@@ -1695,7 +1695,7 @@ translate spanish monika_scamming_a4438024:
 translate spanish monika_scamming_93f11d8d:
 
     # m 2ekd "If this ever happens to you, don't feel bad,{w=0.2} {nw}"
-    m 2ekd "Si alguna vez te pasa esto no te sientas mal,{w=0.2} {nw}"
+    m 2ekd "Si alguna vez te pasa esto, no te sientas mal,{w=0.2} {nw}"
 
 # game/script-topics.rpy:15614
 translate spanish monika_scamming_c113cd3d:
@@ -1707,7 +1707,7 @@ translate spanish monika_scamming_c113cd3d:
 translate spanish monika_scamming_b8911088:
 
     # m 7ekd "Falling for a scam does {i}not{/i} mean you're stupid, or a loser, or anything else...{w=0.3}{nw}"
-    m 7ekd "Caer en una estafa no significa que seas tont[end_letter_gender], ingenu[end_letter_gender] ni nada por el estilo... {w=0.3}{nw}"
+    m 7ekd "Caer en una estafa no significa que seas tont[end_letter_gender], fracasad[end_letter_gender] ni nada por el estilo... {w=0.3}{nw}"
 
 # game/script-topics.rpy:15616
 translate spanish monika_scamming_50ba7fef:
@@ -1779,7 +1779,7 @@ translate spanish monika_auroras_cd53e69f:
 translate spanish monika_auroras_04ca858a:
 
     # extend 3eud "Since it's something that happens in the sky, clouds can get in the way."
-    extend 3eud "como es algo que ocurre en el cielo, las nubes pueden interponerse."
+    extend 3eud "Como es algo que ocurre en el cielo, las nubes pueden interponerse."
 
 # game/script-topics.rpy:15642
 translate spanish monika_auroras_273d3a0d:
@@ -1827,25 +1827,25 @@ translate spanish monika_auroras_e155ff6a:
 translate spanish monika_auroras_95e43aa4:
 
     # m 1dkbsa "Just imagine the two of us..."
-    m 1dkbsa "Imagínanos a los dos..."
+    m 1dkbsa "Imagínanos a l[end_letter_gender]s dos..."
 
 # game/script-topics.rpy:15651
 translate spanish monika_auroras_410d99bc:
 
     # m "Lying on a soft mattress of snow, holding hands..."
-    m "Tumbados en un suave manto de nieve, cogidos de la mano..."
+    m "Tumbad[end_letter_gender]s en un suave manto de nieve, cogid[end_letter_gender]s de la mano..."
 
 # game/script-topics.rpy:15652
 translate spanish monika_auroras_86a8219d:
 
     # m 1subsu "Looking up at those dazzling lights in the sky, dancing just for us..."
-    m 1subsu "Mirando hacia esas luces deslumbrantes en el cielo, bailando solo para nosotros..."
+    m 1subsu "Mirando hacia esas luces deslumbrantes en el cielo, bailando solo para nosotr[end_letter_gender]s..."
 
 # game/script-topics.rpy:15653
 translate spanish monika_auroras_be122ff4:
 
     # m 1dubsu "Listening to each other's gentle breathing...{w=0.5}the freshness of the crisp night air filling our lungs..."
-    m 1dubsu "Escuchando la respiración suave del otro... {w=0.5} el frescor del aire nocturno llenando nuestros pulmones..."
+    m 1dubsu "Escuchando la respiración suave de la otra persona... {w=0.5} el frescor del aire nocturno llenando nuestros pulmones..."
 
 # game/script-topics.rpy:15655
 translate spanish monika_auroras_6724fc34:
@@ -1983,7 +1983,7 @@ translate spanish monika_boardgames_history_94e2a003:
 translate spanish monika_boardgames_history_c77c8a63:
 
     # m 3eub "Anyway, as it turns out,{w=0.1} the story behind board games and the role they played through the ages is really interesting!"
-    m 3eub "En fin, resulta que{w=0.1} ¡la historia detrás de los juegos de mesa y el papel que tuvieron a lo largo de los siglos es muy interesante!"
+    m 3eub "En fin, ¡resulta que{w=0.1} la historia detrás de los juegos de mesa y el papel que tuvieron a lo largo de los siglos son muy interesantes!"
 
 # game/script-topics.rpy:15733
 translate spanish monika_boardgames_history_ac840902:
