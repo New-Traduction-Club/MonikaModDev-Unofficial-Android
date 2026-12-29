@@ -9,7 +9,7 @@ translate spanish monika_change_weather_24a6fc8b:
 translate spanish monika_change_weather_3576c811:
 
     # m 1dsc "Just give me a second.{w=0.5}.{w=0.5}.{nw}"
-    m 1dsc "Dame... Dame un momentillo.{w=0.5}.{w=0.5}.{nw}"
+    m 1dsc "Dame... dame un momentillo.{w=0.5}.{w=0.5}.{nw}"
 
 # game/zz_weather.rpy:1179
 translate spanish monika_change_weather_c889c235:
@@ -21,7 +21,7 @@ translate spanish monika_change_weather_c889c235:
 translate spanish monika_change_weather_7ba12229:
 
     # m 1hua "That's the current weather, silly."
-    m 1hua "Pero si ese es el clima actual, idiota."
+    m 1hua "Pero si ese es el tiempo que hace ahora, tont[end_letter_gender]."
 
 # game/zz_weather.rpy:1182
 translate spanish monika_change_weather_321f071e:
@@ -33,7 +33,7 @@ translate spanish monika_change_weather_321f071e:
 translate spanish monika_change_weather_7ba12229_1:
 
     # m 1hua "That's the current weather, silly."
-    m 1hua "Pero si ese es el clima actual, idiota."
+    m 1hua "Pero si ese es el tiempo que hace ahora, tont[end_letter_gender]."
 
 # game/zz_weather.rpy:1188
 translate spanish monika_change_weather_321f071e_1:
@@ -45,7 +45,7 @@ translate spanish monika_change_weather_321f071e_1:
 translate spanish monika_change_weather_b6849ce6:
 
     # m 1eka "I thought you didn't like rain."
-    m 1eka "Pensé que no eras mucho de disfrutar de la lluvia."
+    m 1eka "Pensé que no te gustaba mucho la lluvia."
 
 # game/zz_weather.rpy:1203
 translate spanish monika_change_weather_45325133:
@@ -69,7 +69,7 @@ translate spanish monika_change_weather_3d8a873d:
 translate spanish monika_change_weather_3576c811_1:
 
     # m 1dsc "Just give me a second.{w=0.5}.{w=0.5}.{nw}"
-    m 1dsc "Dame... Dame un momentillo.{w=0.5}.{w=0.5}.{nw}"
+    m 1dsc "Dame... dame un momentillo.{w=0.5}.{w=0.5}.{nw}"
 
 # game/zz_weather.rpy:1218
 translate spanish monika_change_weather_c889c235_1:
@@ -81,24 +81,4 @@ translate spanish strings:
     # game/zz_weather.rpy:1115
     old "Can you change the weather?"
     new "¿Puedes cambiar el tiempo?"
-
-    # zz_weather.rpy:941
-    old "Rain"
-    new "Lluvia"
-
-    # zz_weather.rpy:965
-    old "Thunder/Lightning"
-    new "Tormenta electrica"
-
-    # zz_weather.rpy:977
-    old "Overcast"
-    new "Nublado"
-
-    # zz_weather.rpy:1131
-    old "What kind of weather would you like?"
-    new "¿Qué tipo de tiempo te gustaría?"
-
-    # zz_weather.rpy:1156
-    old "Progressive"
-    new "Tiempo progresivo"
 

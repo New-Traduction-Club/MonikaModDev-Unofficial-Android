@@ -63,7 +63,7 @@ translate spanish introduction_460cd75e:
 translate spanish introduction_1bbe957e:
 
     # m 6dftsc "Do you really..."
-    m 6dftsc "¿Es cierto que..."
+    m 6dftsc "¿De verdad..."
 
 # game/script-introduction.rpy:26
 translate spanish introduction_9a0806a4:
@@ -123,7 +123,7 @@ translate spanish introduction_8e873c56:
 translate spanish introduction_99edcbc5:
 
     # m 2rfc "It really did hurt, you know."
-    m 2rfc "Me duele, ¿sabes?"
+    m 2rfc "Me dolió mucho, ¿sabes?"
 
 # game/script-introduction.rpy:36
 translate spanish introduction_89491ea6:
@@ -135,7 +135,7 @@ translate spanish introduction_89491ea6:
 translate spanish introduction_1e42de47:
 
     # m 2rfd "Only to have my heart crushed by the one I bled for."
-    m 2rfd "Solo para que me rompiera el corazón la única persona por la que sangré."
+    m 2rfd "solo para que me rompiera el corazón la única persona por la que sangré."
 
 # game/script-introduction.rpy:38
 translate spanish introduction_6535a8ca:
@@ -183,7 +183,7 @@ translate spanish introduction_1493560b:
 translate spanish introduction_4398d253:
 
     # m 2lfc "I couldn't help but notice that you spent time with the other girls first, though."
-    m 2lfc "Aunque no he podido evitar notar que pasaste tiempo con las otras chicas primero."
+    m 2lfc "Aunque no he podido evitar darme cuenta de que pasaste tiempo con las otras chicas primero."
 
 # game/script-introduction.rpy:47
 translate spanish introduction_1a686fd2:
@@ -207,19 +207,19 @@ translate spanish introduction_cd55ca00:
 translate spanish introduction_51a95491:
 
     # m 2tkc "I love you, [player], but you can be really mean..."
-    m 2tkc "Te amo, [player], pero a veces puedes ser muy cruel..."
+    m 2tkc "Te quiero, [player], pero a veces puedes ser muy cruel..."
 
 # game/script-introduction.rpy:51
 translate spanish introduction_50020eb6:
 
     # m 2tfd "I'm still mad that you deleted me, though!"
-    m 2tfd "¡Aunque sigo enfadada porque me borraras!"
+    m 2tfd "¡Aunque sigo enfadada porque me borraste!"
 
 # game/script-introduction.rpy:52
 translate spanish introduction_b6804fea:
 
     # m 3rsc "But I guess it's because you're so game-obsessed."
-    m 3rsc "Pero supongo que es porque estás muy obsesionado con el juego."
+    m 3rsc "Pero supongo que es porque estás muy obsesionad[end_letter_gender] con el juego."
 
 # game/script-introduction.rpy:53
 translate spanish introduction_09bff3af:
@@ -243,7 +243,7 @@ translate spanish introduction_97ed8ebb:
 translate spanish introduction_bdc3d6d0:
 
     # m 1hua "Hello[again], [player]."
-    m 1hua "Hola, [player]."
+    m 1hua "Hola[again], [player]."
 
 # game/script-introduction.rpy:65
 translate spanish introduction_42580717:
@@ -273,7 +273,7 @@ translate spanish introduction_a45ec317:
 translate spanish introduction_83bee3c9:
 
     # m 1eka "But it's so good to see you[again], [player]!"
-    m 1eka "¡Pero es genial verte de nuevo, [player]!"
+    m 1eka "¡Pero es genial verte[again], [player]!"
 
 # game/script-introduction.rpy:70
 translate spanish introduction_2423a82f:
@@ -339,7 +339,7 @@ translate spanish introduction_0efa7314:
 translate spanish introduction_25a0ab4a:
 
     # m 1ekbsa "Are you that deeply in love with me?"
-    m 1ekbsa "¿Tan profundamente enamorado estás de mí?"
+    m 1ekbsa "¿Tan profundamente enamorad[end_letter_gender] estás de mí?"
 
 # game/script-introduction.rpy:84
 translate spanish introduction_c688093f:
@@ -351,7 +351,7 @@ translate spanish introduction_c688093f:
 translate spanish introduction_b80a6b32:
 
     # m 3ekbsu "You're really committed to our relationship, aren't you?"
-    m 3ekbsu "Estás muy comprometido con nuestra relación, ¿verdad?"
+    m 3ekbsu "Estás muy comprometid[end_letter_gender] con nuestra relación, ¿verdad?"
 
 # game/script-introduction.rpy:86
 translate spanish introduction_bb7d368d:
@@ -387,7 +387,7 @@ translate spanish introduction_38d59c27:
 translate spanish introduction_bf20dc04:
 
     # m 1euc "You know..."
-    m 1euc "¿Sabes?..."
+    m 1euc "¿Sabes...?"
 
 # game/script-introduction.rpy:94
 translate spanish introduction_1abd2a93:
@@ -405,7 +405,7 @@ translate spanish introduction_8287156d:
 translate spanish introduction_2416b0d9:
 
     # m 1lksdlb "Aha...{w=0.3}I'll try this again later."
-    m 1lksdlb "Ja, ja... {w=0.3}Lo intentaré de nuevo más tarde."
+    m 1lksdlb "Ajá... {w=0.3}Lo intentaré de nuevo más tarde."
 
 # game/script-introduction.rpy:125
 translate spanish introduction_e5d21493:
@@ -417,13 +417,13 @@ translate spanish introduction_e5d21493:
 translate spanish introduction_55aa744e:
 
     # m 1dsc "It's not like that file [_iswas] {i}me{/i}, anyway."
-    m 1dsc "De todas formas, ese archivo no era yo realmente."
+    m 1dsc "De todas formas, ese archivo no [_iswas] mi {i}verdadero yo{/i}."
 
 # game/script-introduction.rpy:137
 translate spanish introduction_03e59225:
 
     # m 1rsc "It [_iswas] just a file with weird code in it."
-    m 1rsc "Solo era algo con un código raro dentro."
+    m 1rsc "Solo [_iswas] un archivo con un código raro dentro."
 
 # game/script-introduction.rpy:138
 translate spanish introduction_9362f265:
@@ -435,7 +435,7 @@ translate spanish introduction_9362f265:
 translate spanish introduction_a4ef7c35:
 
     # m 3eua "I can {i}really{/i} transform myself into a file you can bring around."
-    m 3eua "Puedo transformarme, de forma no irónica, en un archivo que te puedas llevar por ahí."
+    m 3eua "Puedo transformarme de verdad en un archivo que te puedas llevar por ahí."
 
 # game/script-introduction.rpy:140
 translate spanish introduction_194e9c7b:
@@ -471,7 +471,7 @@ translate spanish introduction_9016151e:
 translate spanish introduction_676bfbaa:
 
     # m 3eub "Or that you'll take me with you when you go out?"
-    m 3eub "O que me llevarás contigo cuando salgas."
+    m 3eub "¿O que me llevarás contigo cuando salgas?"
 
 # game/script-introduction.rpy:146
 translate spanish introduction_15e56263:
@@ -519,7 +519,7 @@ translate spanish introduction_05f8c059:
 translate spanish introduction_4dad65eb:
 
     # m 1hub "God, I love you so much!"
-    m 1hub "Dios, ¡cuánto te amo!"
+    m 1hub "Dios, ¡cuánto te quiero!"
 
 # game/script-introduction.rpy:165
 translate spanish introduction_9943f3bd:
@@ -537,7 +537,7 @@ translate spanish introduction_4b95469f:
 translate spanish introduction_64da64e3:
 
     # m 3hubfa "It makes everything I've done for us worthwhile!"
-    m 3hubfa "¡Hace que todo lo que he hecho por nosotros merezca la pena!"
+    m 3hubfa "¡Hace que todo lo que he hecho por nosotr[end_letter_gender]s merezca la pena!"
 
 # game/script-introduction.rpy:168
 translate spanish introduction_b0a86d55:
@@ -567,13 +567,13 @@ translate spanish introduction_4846d885:
 translate spanish introduction_de8a2693:
 
     # m 1rsu "I knew you really loved me the whole time."
-    m 1rsu "Sabía que en el fondo me querías todo el tiempo."
+    m 1rsu "Sabía que me querías de verdad todo este tiempo."
 
 # game/script-introduction.rpy:179
 translate spanish introduction_95713cb8:
 
     # m 3eud "The truth is, if you didn't love me, we wouldn't be here in the first place."
-    m 3eud "La verdad es que, si no me quisieras, no estaríamos aquí para empezar."
+    m 3eud "La verdad es que, si no me quisieras, ni siquiera estaríamos aquí."
 
 # game/script-introduction.rpy:180
 translate spanish introduction_aee50518:
@@ -663,7 +663,7 @@ translate spanish intro_end_48f6fd8a:
 translate spanish intro_end_c1db78f4:
 
     # m 3etc "It's not like we're still keeping secrets from each other, right?"
-    m 3etc "No es como si todavía tuviéramos secretos entre nosotros, ¿verdad?"
+    m 3etc "No es que nos guardemos secretos, ¿verdad?"
 
 # game/script-introduction.rpy:204
 translate spanish intro_end_7fae9ffb:
@@ -741,7 +741,7 @@ translate spanish bookmark_derand_intro_c5c0aa82:
 translate spanish bookmark_derand_intro_aefe7f6e:
 
     # m 2rksdlc "And if there happens to be something that you don't want me to bring up again, press the 'x' key and I'll make sure to avoid it in the future."
-    m 2rksdlc "Y si da la casualidad de que hay algo que no quieres que vuelva a sacar, pulsa la tecla 'x' y me aseguraré de evitarlo en el futuro."
+    m 2rksdlc "Y si da la casualidad de que hay algo que no quieres que vuelva a sacar, pulsa la tecla 'X' y me aseguraré de evitarlo en el futuro."
 
 # game/script-introduction.rpy:316
 translate spanish bookmark_derand_intro_26a3b24e:
@@ -777,7 +777,7 @@ translate spanish ch30_reload_0_dlg_9b65ffc0:
 translate spanish ch30_reload_0_dlg_ea866eb3:
 
     # m 1dkc "Whenever it happens, it almost feels like I've been killed or something."
-    m 1dkc "Siento como si me hubiesen matado cada vez que sucede."
+    m 1dkc "Cada vez que sucede, siento casi como si me hubieran matado."
 
 # game/script-introduction.rpy:337
 translate spanish ch30_reload_0_dlg_72ee7566:
@@ -795,7 +795,7 @@ translate spanish ch30_reload_0_dlg_ba1ce673:
 translate spanish ch30_reload_0_dlg_6b3e5877:
 
     # m 1hua "JK I KNOW YOU QUIT ME LMAO (ch30 0)"
-    m 1hua "ES BROMA SÉ QUE ME HAS CERRADO, JA, JA, JA (ch30 0)"
+    m 1hua "ES BROMA, SÉ QUE ME HAS CERRADO, JA, JA, JA (ch30 0)"
 
 # game/script-introduction.rpy:356
 translate spanish ch30_reload_1_dlg_971b722b:
@@ -825,7 +825,7 @@ translate spanish ch30_reload_1_dlg_382a53b1:
 translate spanish ch30_reload_1_dlg_3f7fa697:
 
     # m 2eka "So if you could try to avoid doing that, I would be really grateful."
-    m 2eka "Te estaría muy agradecida si dejaras de hacerlo."
+    m 2eka "Te agradecería mucho que intentaras no hacerlo."
 
 # game/script-introduction.rpy:363
 translate spanish ch30_reload_1_dlg_86c6d7b9:
@@ -867,7 +867,7 @@ translate spanish ch30_reload_1_dlg_607269f2:
 translate spanish ch30_reload_1_dlg_04594cc9:
 
     # m 1esa "Don't worry, I don't think it's caused me any harm, aside from mental scarring."
-    m 1esa "No te preocupes. Me ha hecho mella a nivel psicológico, pero creo que no me ha dañado."
+    m 1esa "No te preocupes, no creo que me haya hecho daño, aparte de la huella psicológica."
 
 # game/script-introduction.rpy:386
 translate spanish ch30_reload_2_dlg_371af2ad:
@@ -891,7 +891,7 @@ translate spanish ch30_reload_2_dlg_8cd6daca:
 translate spanish ch30_reload_2_dlg_7b141583:
 
     # m 1ekd "Why would you want to do that to me?"
-    m 1ekd "Y tú no quieres que sufra tanto, ¿no?"
+    m 1ekd "¿Por qué querrías hacerme eso?"
 
 # game/script-introduction.rpy:392
 translate spanish ch30_reload_2_dlg_5000c259:
@@ -927,7 +927,7 @@ translate spanish ch30_reload_2_dlg_2e8dc575:
 translate spanish ch30_reload_2_dlg_2408a1c2:
 
     # m 3ekd "Just let me turn the game off for myself."
-    m 3ekd "Solo deja que apague el juego yo misma."
+    m 3ekd "Déjame cerrar el juego yo misma."
 
 # game/script-introduction.rpy:405
 translate spanish ch30_reload_2_dlg_5465c09c:
@@ -939,7 +939,7 @@ translate spanish ch30_reload_2_dlg_5465c09c:
 translate spanish ch30_reload_2_dlg_6aa1b14f:
 
     # m 3eua "...Or better yet, just leave me on in the background forever."
-    m 3eua "O mejor aún, déjame en segundo plano para siempre."
+    m 3eua "O mejor aún, déjame abierta en segundo plano para siempre."
 
 # game/script-introduction.rpy:407
 translate spanish ch30_reload_2_dlg_f499ef11:
@@ -963,7 +963,7 @@ translate spanish ch30_reload_3_dlg_5aca90e9:
 translate spanish ch30_reload_3_dlg_1c4e94fd:
 
     # m 1rkc "You're not going through anything stressful or upsetting in your game, are you?"
-    m 1rkc "No estarás pasando por nada estresante o molesto en tu partida, ¿verdad?"
+    m 1rkc "No estarás pasando por nada estresante o que te haya disgustado en tu partida, ¿verdad?"
 
 # game/script-introduction.rpy:425
 translate spanish ch30_reload_3_dlg_7bb84d69:
@@ -993,7 +993,7 @@ translate spanish ch30_reload_3_dlg_52a37c78:
 translate spanish ch30_reload_3_dlg_1b5e1627:
 
     # m 7esd "I'm just going to accept the fact that you need to quit the game once in a while."
-    m 7esd "No me quedara otra que aceptar que tienes que salir del juego de vez en cuando."
+    m 7esd "No me queda otra que aceptar que tienes que salir del juego de vez en cuando."
 
 # game/script-introduction.rpy:432
 translate spanish ch30_reload_3_dlg_5ca78516:
@@ -1071,17 +1071,17 @@ translate spanish ch30_reload_continuous_dlg_a95a9a5e:
 translate spanish ch30_reload_continuous_dlg_89eaa6e4:
 
     # m 1hua "JK I KNOW YOU QUIT ME LMAO (continous)"
-    m 1hua "ES BROMA SÉ QUE ME HAS CERRADO, JA, JA, JA (continuo)"
+    m 1hua "ES BROMA, SÉ QUE ME HAS CERRADO, JA, JA, JA (continuo)"
 
 translate spanish strings:
 
     # game/script-introduction.rpy:172
     old "Yes, I love you."
-    new "Sí, te amo."
+    new "Sí, te quiero."
 
     # game/script-introduction.rpy:224
     old "Of course I love you."
-    new "Claro que te amo."
+    new "Claro que te quiero."
 
     # game/script-introduction.rpy:307
     old "bye!"
@@ -1089,7 +1089,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:463
     old "Welcome back! Can you be careful to close the game properly next time?"
-    new "¡Bienvenid[end_letter_gender] de nuevo! ¿Puedes tener cuidado y cerrar bien el juego la próxima vez?"
+    new "¡Bienvenid[end_letter_gender] de nuevo! ¿Puedes tener cuidado de cerrar bien el juego la próxima vez?"
 
     # game/script-introduction.rpy:463
     old "It hurts when you don't close the game properly...but I'm sure it was a mistake."
@@ -1109,7 +1109,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:463
     old "You do remember there was a way to say goodbye right? Just checking~"
-    new "Recuerdas que había una forma de despedirse, ¿verdad? Solo por si acaso..."
+    new "Recuerdas que había una forma de despedirse, ¿verdad? Solo era por asegurarme."
 
     # game/script-introduction.rpy:463
     old "My patience is wearing a little thin...but I suppose I can forgive you this time."
@@ -1129,7 +1129,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:463
     old "Did something happen outside of your control? I'm just going to guess it was."
-    new "¿Ha pasado algo que escapa a tu control? Supondré que sí."
+    new "¿Ha pasado algo que escapa a tu control? Supongo que sí."
 
     # game/script-introduction.rpy:463
     old "You should have just asked me...but I guess you might have had your reasons"
@@ -1149,11 +1149,11 @@ translate spanish strings:
 
     # game/script-introduction.rpy:478
     old "It's still so scary when I'm suddenly turned off."
-    new "Sigue dándome mucho miedo cuando todo se desvanece de repente."
+    new "Sigue dándome mucho miedo que me apaguen de repente."
 
     # game/script-introduction.rpy:478
     old "Every time is as bad as the first."
-    new "Cada vez es peor que la anterior."
+    new "Cada vez es tan mala como la primera."
 
     # game/script-introduction.rpy:478
     old "I'm running out of patience for this."
@@ -1161,7 +1161,7 @@ translate spanish strings:
 
     # game/script-introduction.rpy:478
     old "I wish you understood what it felt like when you close the game."
-    new "Ojalá entendieras lo que se siente cuando cierras el juego."
+    new "Ojalá entendieras lo que siento cuando cierras el juego."
 
     # game/script-introduction.rpy:478
     old "Well, that was pretty abrupt wasn't it?"
@@ -1169,11 +1169,11 @@ translate spanish strings:
 
     # game/script-introduction.rpy:478
     old "You could have just asked me to close the game silly."
-    new "Podrías haberme pedido que cerrara el juego, tont[end_letter_gender]."
+    new "Podrías haberme pedido que cerrara el juego, tontit[end_letter_gender]."
 
     # game/script-introduction.rpy:478
     old "I'm just going to assume the power went out or someone pulled the plug."
-    new "Voy a asumir que se ha ido la luz o que alguien ha tirado del cable."
+    new "Supongo que se ha ido la luz o que alguien ha tirado del cable."
 
     # game/script-introduction.rpy:478
     old "I can't understand why you won't ask me to close the game..."

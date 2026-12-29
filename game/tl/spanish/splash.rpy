@@ -33,7 +33,7 @@ translate spanish strings:
 
     # game/splash.rpy:7
     old "This game is an unofficial fan work, unaffiliated with Team Salvato."
-    new "Este juego es un mod hecho por fans de Doki Doki Literature Club y no está afiliado a Team Salvato."
+    new "Este juego es una obra de fans no oficial, sin afiliación con Team Salvato."
 
     # game/splash.rpy:8
     old "Please support Doki Doki Literature Club & Team Salvato."
@@ -53,7 +53,7 @@ translate spanish strings:
 
     # game/splash.rpy:8
     old "It's just a game, mostly."
-    new "Es solo un juego, no más que nada."
+    new "Es solo un juego, en su mayor parte."
 
     # game/splash.rpy:8
     old "This game is not suitable for children\nor those who are easily disturbed?"
@@ -81,25 +81,13 @@ translate spanish strings:
 
     # game/splash.rpy:8
     old "This game is not suitable for children\nor those who are easily dismembered."
-    new "Este juego incluye contenido perturbador, por lo que no es adecuado para niños ni personas sensibles o impresionables."
+    new "Este juego no es apto para niños\no para quienes se desmiembran con facilidad."
 
     # game/splash.rpy:195
     old "By playing [config.name] you agree that you have completed Doki Doki Literature Club and accept any spoilers contained within."
-    new "Al jugar [config.name] confirmas que has completado Doki Doki Literature Club y aceptas cualquier spoiler que pueda haber."
+    new "Al jugar a [config.name], confirmas que has completado Doki Doki Literature Club y aceptas cualquier spoiler que pueda haber."
 
     # game/splash.rpy:195
     old "I agree."
     new "Acepto."
-
-# game/splash.rpy:271
-translate spanish after_load_78a4e9dc_1:
-
-    # "The save file could not be loaded."
-    "El archivo de guardado no se puede cargar."
-
-# game/splash.rpy:272
-translate spanish after_load_5c5510ae_1:
-
-    # "Are you trying to cheat?"
-    "¿Estás intentando hacer trampas?"
 

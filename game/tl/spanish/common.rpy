@@ -178,7 +178,7 @@
 
     # renpy/common/00action_file.rpy:617
     old "File page [text]"
-    new "Nombre del archivo [text]"
+    new "Página de archivo [text]"
 
     # renpy/common/00action_file.rpy:675
     old "Page {}"
@@ -198,7 +198,7 @@
 
     # renpy/common/00action_file.rpy:888
     old "Previous file page."
-    new "Página anterior"
+    new "Página anterior."
 
     # renpy/common/00action_file.rpy:949
     old "Quick save complete."
@@ -262,7 +262,7 @@
 
     # renpy/common/00director.rpy:1662
     old "Change"
-    new "cambiar"
+    new "Cambiar"
 
     # renpy/common/00director.rpy:1664
     old "Add"
@@ -338,55 +338,55 @@
 
     # renpy/common/00gui.rpy:448
     old "Are you sure?"
-    new "¿Estás seguro?"
+    new "¿Lo confirmas?"
 
     # renpy/common/00gui.rpy:449
     old "Are you sure you want to delete this save?"
-    new "¿Estás seguro de borrar esta partida?"
+    new "¿De verdad quieres borrar esta partida?"
 
     # renpy/common/00gui.rpy:450
     old "Are you sure you want to overwrite your save?"
-    new "¿Estás seguro de sobreescribir tu partida?"
+    new "¿De verdad quieres sobrescribir tu partida?"
 
     # renpy/common/00gui.rpy:451
     old "Loading will lose unsaved progress.\nAre you sure you want to do this?"
-    new "¿Estás seguro de cargar? Se perderá el progreso no guardado."
+    new "¿De verdad quieres cargar? Se perderá el progreso no guardado."
 
     # renpy/common/00gui.rpy:452
     old "Are you sure you want to quit?"
-    new "¿Estás seguro de salir?"
+    new "¿De verdad quieres salir?"
 
     # renpy/common/00gui.rpy:453
     old "Are you sure you want to return to the main menu?\nThis will lose unsaved progress."
-    new "¿Estás seguro de volver al menú principal? Se perderá el progreso no guardado."
+    new "¿De verdad quieres volver al menú principal? Se perderá el progreso no guardado."
 
     # renpy/common/00gui.rpy:454
     old "Are you sure you want to continue where you left off?"
-    new "¿Estás seguro de continuar donde lo dejaste?"
+    new "¿De verdad quieres continuar donde lo dejaste?"
 
     # renpy/common/00gui.rpy:455
     old "Are you sure you want to end the replay?"
-    new "¿Estás seguro de terminar la repetición?"
+    new "¿De verdad quieres terminar la repetición?"
 
     # renpy/common/00gui.rpy:456
     old "Are you sure you want to begin skipping?"
-    new "¿Estás seguro de comenzar a saltar?"
+    new "¿De verdad quieres comenzar a saltar?"
 
     # renpy/common/00gui.rpy:457
     old "Are you sure you want to skip to the next choice?"
-    new "¿Estás seguro de saltar hasta la siguiente elección?"
+    new "¿De verdad quieres saltar hasta la siguiente elección?"
 
     # renpy/common/00gui.rpy:458
     old "Are you sure you want to skip unseen dialogue to the next choice?"
-    new "¿Estás seguro de saltar el diálogo no visto hasta la siguiente elección?"
+    new "¿De verdad quieres saltar el diálogo no visto hasta la siguiente elección?"
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
-    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir sí si eres el único usuario del dispositivo. ¿Confías en el creador de la partida y en todos los que pudieron haber cambiado el archivo?"
+    new "Esta partida se creó en otro dispositivo. Las partidas creadas con mala intención pueden dañar tu ordenador. ¿Confías en quien creó esta partida y en cualquiera que haya podido modificar el archivo?"
 
     # renpy/common/00gui.rpy:460
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
-    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir sí si eres el único usuario del dispositivo."
+    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir 'sí' si eres la única persona que usa el dispositivo."
 
     # renpy/common/00keymap.rpy:325
     old "Failed to save screenshot as %s."
@@ -398,7 +398,7 @@
 
     # renpy/common/00library.rpy:251
     old "Skip Mode"
-    new "Modo de skip"
+    new "Modo de salto"
 
     # renpy/common/00library.rpy:338
     old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
@@ -446,7 +446,7 @@
 
     # renpy/common/_errorhandling.rpym:676
     old "Opens the traceback.txt file in a text editor."
-    new "Abrir traceback.txt en un editor de texto."
+    new "Abre traceback.txt en un editor de texto."
 
     # renpy/common/_errorhandling.rpym:678
     old "Copy BBCode"
@@ -454,7 +454,7 @@
 
     # renpy/common/_errorhandling.rpym:680
     old "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/."
-    new "Copiar traceback.txt al portapapeles como BBcode para foros como https://lemmasoft.renai.us/."
+    new "Copia traceback.txt al portapapeles como BBcode para foros como https://lemmasoft.renai.us/."
 
     # renpy/common/_errorhandling.rpym:682
     old "Copy Markdown"
@@ -466,7 +466,7 @@
 
     # renpy/common/_errorhandling.rpym:716
     old "An exception has occurred."
-    new "Un error ha ocurrido."
+    new "Ha ocurrido un error."
 
     # renpy/common/_errorhandling.rpym:739
     old "Rollback"
@@ -506,8 +506,8 @@
 
     # renpy/common/_errorhandling.rpym:774
     old "Quits the game."
-    new "Quita el juego."
+    new "Cierra el juego."
 
     # renpy/common/_errorhandling.rpym:796
     old "Parsing the script failed."
-    new "La compilación del script falló."
+    new "No se pudo analizar el script."

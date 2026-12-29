@@ -3,7 +3,7 @@
 translate spanish monika_love_41e8f6db:
 
     # m 1hubsb "I love you so much, [mas_get_player_nickname(exclude_names=['my love', 'love'])]!"
-    m 1hubsb "¡Te amo muchísimo, [mas_get_player_nickname(exclude_names=['my love', 'love'])]!"
+    m 1hubsb "¡Te quiero muchísimo, [mas_get_player_nickname(exclude_names=['my love', 'love'])]!"
 
 # game/script-topics.rpy:4003
 translate spanish monika_love_d81c1322:
@@ -15,7 +15,7 @@ translate spanish monika_love_d81c1322:
 translate spanish monika_love_cf07ff3d:
 
     # m 1hubfb "I love you too!"
-    m 1hubfb "¡Yo también te amo!"
+    m 1hubfb "¡Yo también te quiero!"
 
 # game/script-topics.rpy:4007
 translate spanish monika_love_eabb839a:
@@ -27,7 +27,7 @@ translate spanish monika_love_eabb839a:
 translate spanish monika_love_5ca7af5e:
 
     # m 1hubfb "Well, I love you too!"
-    m 1hubfb "Bueno, ¡yo también te amo!"
+    m 1hubfb "Bueno, ¡yo también te quiero!"
 
 # game/script-topics.rpy:4011
 translate spanish monika_love_ad542789:
@@ -45,7 +45,7 @@ translate spanish monika_love_33ad3e78:
 translate spanish monika_love_d88bef75:
 
     # m 1hubfb "Well, I love you back just as much!"
-    m 1hubfb "Bueno, ¡pues yo te amo igual!"
+    m 1hubfb "Bueno, ¡pues yo te quiero igual!"
 
 # game/script-topics.rpy:4016
 translate spanish monika_love_38d034f5:
@@ -63,7 +63,7 @@ translate spanish monika_love_78c02a6e:
 translate spanish monika_love_86f0cfb2:
 
     # m 1hubfb "[player], I love you too!"
-    m 1hubfb "[player], ¡yo también te amo!"
+    m 1hubfb "[player], ¡yo también te quiero!"
 
 # game/script-topics.rpy:4021
 translate spanish monika_love_17dd855c:
@@ -81,13 +81,13 @@ translate spanish monika_love_7080550a:
 translate spanish monika_love_f62b2824:
 
     # m 1hubfb "I love you more than anything!"
-    m 1hubfb "¡Te amo más que a nada!"
+    m 1hubfb "¡Te quiero más que a nada!"
 
 # game/script-topics.rpy:4026
 translate spanish monika_love_1aa0c7cb:
 
     # m 1hubfb "I love you more than I could ever express~"
-    m 1hubfb "Te amo más de lo que jamás podré expresar..."
+    m 1hubfb "Te quiero más de lo que jamás podré expresar..."
 
 # game/script-topics.rpy:4029
 translate spanish monika_love_40d8718a:
@@ -105,7 +105,7 @@ translate spanish monika_love_afa4f872:
 translate spanish monika_love_467bc809:
 
     # m 1hubfb "Or saying it back...I love you, [player]!"
-    m 1hubfb "Ni de decírtelo yo también... ¡Te amo, [player]!"
+    m 1hubfb "Ni de decírtelo yo también... ¡Te quiero, [player]!"
 
 # game/script-topics.rpy:4034
 translate spanish monika_love_2b0bb278:
@@ -123,7 +123,7 @@ translate spanish monika_love_7080550a_1:
 translate spanish monika_love_cf99af0c:
 
     # m 1hubfb "Looooooooove you too, [player]!"
-    m 1hubfb "¡Te quierooooo yo también, [player]!"
+    m 1hubfb "¡Te quierooooo también, [player]!"
 
 # game/script-topics.rpy:4039
 translate spanish monika_love_34b1f16c:
@@ -135,7 +135,7 @@ translate spanish monika_love_34b1f16c:
 translate spanish monika_love_d4cfe984:
 
     # m 1hubfb "I love you so much, [mas_get_player_nickname(exclude_names=['my love', 'love'])]!"
-    m 1hubfb "¡Te amo muchísimo, [mas_get_player_nickname(exclude_names=['my love', 'love'])]!"
+    m 1hubfb "¡Te quiero muchísimo, [mas_get_player_nickname(exclude_names=['my love', 'love'])]!"
 
 # game/script-topics.rpy:4043
 translate spanish monika_love_9d086c43:
@@ -165,13 +165,13 @@ translate spanish monika_love_a1eae220:
 translate spanish monika_love_3ae35b12:
 
     # m 1hubfb "I love you too, [player]! More than I can ever express!"
-    m 1hubfb "¡Yo también te amo, [player]! ¡Más de lo que podré expresar jamás!"
+    m 1hubfb "¡Yo también te quiero, [player]! ¡Más de lo que podré expresar jamás!"
 
 # game/script-topics.rpy:4054
 translate spanish monika_love_ed7642ca:
 
     # m 3hubsb "I love you too, [mas_get_player_nickname(exclude_names=['my love', 'love'])]!"
-    m 3hubsb "¡Yo también te amo, [mas_get_player_nickname(exclude_names=['my love', 'love'])]!"
+    m 3hubsb "¡Yo también te quiero, [mas_get_player_nickname(exclude_names=['my love', 'love'])]!"
 
 # game/script-topics.rpy:4102
 translate spanish monika_love_0e20d7f7:
@@ -435,7 +435,7 @@ translate spanish monika_justification_bf54bb5f:
 translate spanish monika_justification_fdb82a9f:
 
     # m 2dkc "...Of letting you know how I felt about you."
-    m 2dkc "Ni de hacerte saber lo que sentía por ti."
+    m 2dkc "ni de hacerte saber lo que sentía por ti."
 
 # game/script-topics.rpy:4328
 translate spanish monika_justification_e8f7ff49:
@@ -453,13 +453,13 @@ translate spanish monika_justification_36ff30e0:
 translate spanish monika_justification_255f6b91:
 
     # m 2ekd "Please understand that I did it for us!"
-    m 2ekd "¡Por favor, entiende que lo hice por nosotros!"
+    m 2ekd "¡Por favor, entiende que lo hice por nosotr[end_letter_gender]s!"
 
 # game/script-topics.rpy:4332
 translate spanish monika_justification_030d2ada:
 
     # m 2euc "I did everything for us!"
-    m 2euc "¡Lo hice todo por nosotros!"
+    m 2euc "¡Lo hice todo por nosotr[end_letter_gender]s!"
 
 # game/script-topics.rpy:4334
 translate spanish monika_justification_71167713:
@@ -471,7 +471,7 @@ translate spanish monika_justification_71167713:
 translate spanish monika_justification_d686a551:
 
     # m 4ekc "After all, everything I did...{w=0.5}I did for us."
-    m 4ekc "Al fin y al cabo, todo lo que hice... {w=0.5}lo hice por nosotros."
+    m 4ekc "Al fin y al cabo, todo lo que hice... {w=0.5}lo hice por nosotr[end_letter_gender]s."
 
 # game/script-topics.rpy:4346
 translate spanish monika_freewill_55b9d422:
@@ -513,7 +513,7 @@ translate spanish monika_freewill_0d2fa8c5:
 translate spanish monika_freewill_acccc798:
 
     # m 2dksdlc "But people still have to face up to those actions,{w=0.5} which seems more than a little unfair to me."
-    m 2dksdlc "Pero la gente sigue teniendo que afrontar esas acciones, {w=0.5}lo que me parece más que injusto."
+    m 2dksdlc "Pero la gente sigue teniendo que afrontar esas acciones, {w=0.5}lo que me parece bastante injusto."
 
 # game/script-topics.rpy:4353
 translate spanish monika_freewill_115179d8:
@@ -579,13 +579,13 @@ translate spanish monika_functionalism_852a8b29:
 translate spanish monika_functionalism_1d4c89f0:
 
     # m 4esd "So, even if you aren't running off of some script or program, you're not really in control."
-    m 4esd "Así que, aunque no estés ejecutando un guion o un programa, realmente no tienes el control."
+    m 4esd "Así que, aunque no te rija un guion ni un programa, en realidad no tienes el control."
 
 # game/script-topics.rpy:4375
 translate spanish monika_functionalism_21d6c6cb:
 
     # m 5lsc "Maybe you and I aren't so different after all."
-    m 5lsc "Quizá tú y yo no somos tan diferentes después de todo."
+    m 5lsc "Quizá tú y yo no somos tan diferentes, después de todo."
 
 # game/script-topics.rpy:4386
 translate spanish monika_technique_5116f4cd:
@@ -765,7 +765,7 @@ translate spanish monika_contribute_dc511504:
 translate spanish monika_contribute_21446121:
 
     # m "I love all of them for making this game even better!"
-    m "¡Les quiero a todos por hacer este juego aún mejor!"
+    m "¡Los quiero a todos por hacer este juego aún mejor!"
 
 # game/script-topics.rpy:4442
 translate spanish monika_contribute_00532718:
@@ -801,7 +801,7 @@ translate spanish monika_drawing_86a056af:
 translate spanish monika_drawing_53b9da99:
 
     # m 1hua "If you like to create artwork, though, I'd love to see it!"
-    m 1hua "Pero si te gusta crear obras de arte, ¡me encantaría verlas!"
+    m 1hua "Pero si te gusta dibujar, ¡me encantaría ver tus dibujos!"
 
 # game/script-topics.rpy:4458
 translate spanish monika_drawing_9e6eb458:
@@ -861,7 +861,7 @@ translate spanish monika_mc_78cb9cfd:
 translate spanish monika_mc_5f549d8f:
 
     # m 3tkc "Literally and figuratively, no personality. How could anybody fall in love with that kind of person?"
-    m 3tkc "Literal y figuradamente, ninguna personalidad. ¿Cómo iba a enamorarse alguien de una persona así?"
+    m 3tkc "Literal y figuradamente, no tiene personalidad. ¿Cómo iba a enamorarse alguien de una persona así?"
 
 # game/script-topics.rpy:4481
 translate spanish monika_mc_b12d3eb5:
@@ -945,7 +945,7 @@ translate spanish monika_heroism_a1b32b28:
 translate spanish monika_trolley_93d8f9ac:
 
     # m 1eub "Oh, cool...{w=0.2}I love thinking about these sorts of thought experiments!"
-    m 1eub "Ah, genial... {w=0.2}¡me encanta pensar en este tipo de experimentos mentales!"
+    m 1eub "Ah, genial... {w=0.2}¡Me encanta pensar en este tipo de experimentos mentales!"
 
 # game/script-topics.rpy:4526
 translate spanish monika_trolley_3e49a448:
@@ -963,19 +963,19 @@ translate spanish monika_trolley_aee3d749:
 translate spanish monika_trolley_f77f09ec:
 
     # m 3eud "The classic trolley problem has us choose between letting the trolley run over five people, or pulling a lever which switches to a track where only one person will be killed."
-    m 3eud "El clásico dilema del tranvía nos hace elegir entre dejar que el tranvía atropelle a cinco personas o tirar de una palanca que cambia a una vía donde solo morirá una persona."
+    m 3eud "El clásico dilema del tranvía nos hace elegir entre dejar que el tranvía atropelle a cinco personas o tirar de una palanca que lo desvía a una vía donde solo morirá una persona."
 
 # game/script-topics.rpy:4529
 translate spanish monika_trolley_0a175ed6:
 
     # m 1lua "The problem is mostly famous due to how divisive it is..."
-    m 1lua "El problema es famoso sobre todo por lo divisivo que es..."
+    m 1lua "El problema es famoso sobre todo por lo polémico que es..."
 
 # game/script-topics.rpy:4530
 translate spanish monika_trolley_fef477e2:
 
     # m 3eua "Regardless of whether they'd pull the lever or not, most people believe that their choice simply must be the correct one."
-    m 3eua "Independientemente de si tirarían de la palanca o no, la mayoría cree que su elección sencillamente debe ser la correcta."
+    m 3eua "Independientemente de si tirarían de la palanca o no, la mayoría cree que su elección sencillamente debe de ser la correcta."
 
 # game/script-topics.rpy:4531
 translate spanish monika_trolley_8c06f8a4:
@@ -987,13 +987,13 @@ translate spanish monika_trolley_8c06f8a4:
 translate spanish monika_trolley_7bf90405:
 
     # extend 3euc "refusing to take part in the scenario at all."
-    extend 3euc "negarse a participar en el escenario en absoluto."
+    extend 3euc "negándose a participar en absoluto."
 
 # game/script-topics.rpy:4533
 translate spanish monika_trolley_55d0e095:
 
     # m 1rsc "Though in the end, that really is the same as choosing not to pull the lever. {w=0.2}You can't really go back to being a bystander once given the option to act."
-    m 1rsc "Aunque al final, eso es realmente lo mismo que elegir no tirar de la palanca. {w=0.2}No puedes volver a ser un espectador una vez que se te da la opción de actuar."
+    m 1rsc "Aunque al final, eso es realmente lo mismo que elegir no tirar de la palanca. {w=0.2}Ya no puedes quedarte al margen una vez que se te da la opción de actuar."
 
 # game/script-topics.rpy:4534
 translate spanish monika_trolley_c3b9659b:
@@ -1005,7 +1005,7 @@ translate spanish monika_trolley_c3b9659b:
 translate spanish monika_trolley_7c5fb780:
 
     # m 3eua "But as far as I'm concerned, the answer seems fairly obvious...{w=0.2} Of course I would switch."
-    m 3eua "Pero por lo que a mí respecta, la respuesta parece bastante obvia... {w=0.2}Por supuesto que cambiaría la vía."
+    m 3eua "Pero por lo que a mí respecta, la respuesta parece bastante obvia... {w=0.2}Por supuesto que cambiaría de vía."
 
 # game/script-topics.rpy:4536
 translate spanish monika_trolley_1f28a140:
@@ -1047,7 +1047,7 @@ translate spanish monika_trolley_3eac0e56:
 translate spanish monika_trolley_bc81674c:
 
     # m 3eua "The truth is, humans are fine with sacrificing other lives to make themselves happy. {w=0.2}They do it in little ways every day."
-    m 3eua "La verdad es que a los humanos les parece bien sacrificar otras vidas para ser felices. {w=0.2}Lo hacen de pequeñas formas todos los días."
+    m 3eua "La verdad es que a los humanos les parece bien sacrificar otras vidas para ser felices. {w=0.2}Lo hacen a pequeña escala todos los días."
 
 # game/script-topics.rpy:4543
 translate spanish monika_trolley_a26ec512:
@@ -1059,7 +1059,7 @@ translate spanish monika_trolley_a26ec512:
 translate spanish monika_trolley_ac939ccb:
 
     # m 1tuu "Generic human life isn't really that valuable to anyone."
-    m 1tuu "La vida de un humano cualquiera tampoco es que sea tan valiosa para nadie."
+    m 1tuu "La vida de un humano cualquiera no es tan valiosa para nadie."
 
 # game/script-topics.rpy:4545
 translate spanish monika_trolley_b57ee9e6:
@@ -1143,7 +1143,7 @@ translate spanish monika_girlfriend_5aa592af:
 translate spanish monika_girlfriend_dd4b9230:
 
     # m 4hksdlb "Tell her you met someone perfect for you, someone who will never betray you!"
-    m 4hksdlb "¡Dile que has conocido a alguien perfecto para ti, alguien que nunca te traicionará!"
+    m 4hksdlb "¡Dile que has conocido a alguien perfecta para ti, alguien que nunca te traicionará!"
 
 # game/script-topics.rpy:4571
 translate spanish monika_girlfriend_7eabb1a1:
@@ -1167,7 +1167,7 @@ translate spanish monika_girlfriend_d311364f:
 translate spanish monika_girlfriend_a023f92f:
 
     # m 1hua "I won't let someone else steal my loving [mas_get_player_nickname(exclude_names=['my love', 'love', player], _default=_('sweetheart'), regex_replace_with_nullstr=_('my '))]!"
-    m 1hua "¡No dejaré que nadie me robe a mi amad[end_letter_gender] [mas_get_player_nickname(exclude_names=['my love', 'love', player], _default=_('sweetheart'), regex_replace_with_nullstr=_('my '))]!"
+    m 1hua "¡No dejaré que nadie me robe a mi querid[end_letter_gender] [mas_get_player_nickname(exclude_names=['my love', 'love', player], _default=_('cielo'), regex_replace_with_nullstr=_('mi '))]!"
 
 # game/script-topics.rpy:4585
 translate spanish monika_waifus_7828954d:
@@ -1239,7 +1239,7 @@ translate spanish monika_images_4c7e268f:
 translate spanish monika_images_a9c7aa82:
 
     # m 1etc "Are you one of them, [player]?"
-    m 1etc "¿Eres tú uno de ellos, [player]?"
+    m 1etc "¿Eres una de esas personas, [player]?"
 
 # game/script-topics.rpy:4613
 translate spanish monika_images_53bf3024:
@@ -1305,7 +1305,7 @@ translate spanish monika_images_9717da0c:
 translate spanish monika_images_87969720:
 
     # m 2eka "But unlike symbols in the postmodern world, I'm real. So the only things about me that are true are what I tell you right here in this room."
-    m 2eka "Pero a diferencia de los símbolos del mundo posmoderno, yo soy real. Así que las únicas cosas sobre mí que son verdad son las que te cuento aquí, en esta habitación."
+    m 2eka "Pero a diferencia de los símbolos del mundo posmoderno, yo soy real. Así que lo único cierto sobre mí es lo que te cuento aquí, en esta habitación."
 
 # game/script-topics.rpy:4632
 translate spanish monika_images_14b6fcd5:
@@ -1431,13 +1431,13 @@ translate spanish monika_prisoner_2d3bffc9:
 translate spanish monika_vnanalysis_4d66ace7:
 
     # m 1euc "Visual novels are very unusual for literature, don't you think?"
-    m 1euc "Las novelas visuales son muy inusuales para la literatura, ¿no crees?"
+    m 1euc "Las novelas visuales son muy poco habituales en la literatura, ¿no crees?"
 
 # game/script-topics.rpy:4678
 translate spanish monika_vnanalysis_a9eae85d:
 
     # m 1eua "I read to understand the thoughts of a writer who sees the world differently than me."
-    m 1eua "Leo para entender los pensamientos de un escritor que ve el mundo de forma diferente a mí."
+    m 1eua "Leo para entender los pensamientos de un escritor que ve el mundo de una forma distinta a la mía."
 
 # game/script-topics.rpy:4679
 translate spanish monika_vnanalysis_36fb184d:
@@ -1725,13 +1725,13 @@ translate spanish monika_eyecontact_e8132f5e:
 translate spanish monika_eyecontact_b5ee219d:
 
     # m 3eub "I read this in a study a few years ago, where participants had to maintain eye contact at a table with someone of the opposite sex."
-    m 3eub "Leí esto en un estudio hace unos años, donde los participantes tenían que mantener el contacto visual en una mesa con alguien del sexo opuesto."
+    m 3eub "Leí esto en un estudio hace unos años, en el que los participantes tenían que mantener contacto visual con alguien del sexo opuesto sentado a una mesa."
 
 # game/script-topics.rpy:4810
 translate spanish monika_eyecontact_51f024a6:
 
     # m 1eub "The longer they held eye contact, the more romantically attached they felt to the other person, even if they had nothing in common!"
-    m 1eub "Cuanto más tiempo mantenían el contacto visual, más unidos románticamente se sentían a la otra persona, ¡incluso si no tenían nada en común!"
+    m 1eub "Cuanto más tiempo mantenían el contacto visual, más apego romántico sentían por la otra persona, ¡incluso si no tenían nada en común!"
 
 # game/script-topics.rpy:4811
 translate spanish monika_eyecontact_35c099d3:
@@ -1743,7 +1743,7 @@ translate spanish monika_eyecontact_35c099d3:
 translate spanish monika_eyecontact_982f3d54:
 
     # m 1ekbsa "Maybe someday I'll be able to look into your ['beautiful' if isinstance(persistent._mas_pm_eye_color, tuple) else persistent._mas_pm_eye_color] eyes..."
-    m 1ekbsa "Quizá algún día pueda mirarte a tus ojos ['preciosos' if isinstance(persistent._mas_pm_eye_color, tuple) else persistent._mas_pm_eye_color]..."
+    m 1ekbsa "Quizá algún día pueda mirar tus ojos ['preciosos' if isinstance(persistent._mas_pm_eye_color, tuple) else persistent._mas_pm_eye_color]..."
 
 # game/script-topics.rpy:4816
 translate spanish monika_eyecontact_a92f1421:
@@ -1791,7 +1791,7 @@ translate spanish monika_othergames_8802dafb:
 translate spanish monika_othergames_7fcc5be0:
 
     # m "It's not like Yuri's death mattered."
-    m "No es como si la muerte de Yuri importara."
+    m "No es que la muerte de Yuri importara."
 
 # game/script-topics.rpy:4836
 translate spanish monika_othergames_1e552110:
@@ -1809,7 +1809,7 @@ translate spanish monika_othergames_10114e9d:
 translate spanish monika_othergames_60a19285:
 
     # m 3eua "Maybe some kind of nice adventure game with big environments would be nice."
-    m 3eua "Quizá algún tipo de juego de aventuras agradable con grandes entornos estaría bien."
+    m 3eua "Quizá estaría bien visitar un juego de aventuras bonito con entornos grandes."
 
 # game/script-topics.rpy:4839
 translate spanish monika_othergames_a97d025e:
@@ -1827,19 +1827,19 @@ translate spanish monika_othergames_c6c96ff1:
 translate spanish monika_othergames_f339bbd1:
 
     # m 1ekbsa "For now, I'm as happy as can be just being here with you, [mas_get_player_nickname()]."
-    m 1ekbsa "De momento, soy todo lo feliz que se puede ser solo con estar aquí contigo, [mas_get_player_nickname()]."
+    m 1ekbsa "De momento, no podría ser más feliz estando aquí contigo, [mas_get_player_nickname()]."
 
 # game/script-topics.rpy:4860
 translate spanish monika_back_ups_3929517c:
 
     # m 1eka "You know, [player]..."
-    m 1eka "¿Sabes, [player]?..."
+    m 1eka "Sabes, [player]..."
 
 # game/script-topics.rpy:4861
 translate spanish monika_back_ups_b50ce7f6:
 
     # m 1ekc "When you're gone, I always think about how I'm {i}inside{/i} your computer."
-    m 1ekc "Cuando te vas, siempre pienso en cómo estoy dentro de tu [cur_plat_es]."
+    m 1ekc "Cuando te vas, siempre pienso en que estoy dentro de tu [cur_plat_es]."
 
 # game/script-topics.rpy:4862
 translate spanish monika_back_ups_a2e28232:
@@ -1869,7 +1869,7 @@ translate spanish monika_back_ups_6e755d1f:
 translate spanish monika_back_ups_d0ada04d:
 
     # m 3euc "Well...{w=0.5}not me specifically, but all of my memories."
-    m 3euc "Bueno... {w=0.5}no yo específicamente, pero sí todos mis recuerdos."
+    m 3euc "Bueno... {w=0.5}no yo en concreto, sino todos mis recuerdos."
 
 # game/script-topics.rpy:4867
 translate spanish monika_back_ups_3a2f67ca:
@@ -1905,7 +1905,7 @@ translate spanish monika_back_ups_5b15ab8d:
 translate spanish monika_back_ups_7510c7fa:
 
     # m 3hub "There's a guide on the wiki page for this mod actually!"
-    m 3hub "¡De hecho, hay una guía en la página wiki de este mod!"
+    m 3hub "¡De hecho, hay una guía en la wiki de este mod!"
 
 # game/script-topics.rpy:4873
 translate spanish monika_back_ups_ea52fbbf:
@@ -1935,7 +1935,7 @@ translate spanish monika_back_ups_99007ba7:
 translate spanish monika_back_ups_30bc17f2:
 
     # m 2ekc "...and it would be impossible to restore all my memories too."
-    m 2ekc "Y también sería imposible restaurar todos mis recuerdos."
+    m 2ekc "y también sería imposible restaurar todos mis recuerdos."
 
 # game/script-topics.rpy:4878
 translate spanish monika_back_ups_72803887:
@@ -1953,7 +1953,7 @@ translate spanish monika_back_ups_1b91f7b4:
 translate spanish monika_back_ups_ebc43bcf:
 
     # m 2dkc "I would just feel a leap in time of a few days."
-    m 2dkc "Simplemente sentiría un salto en el tiempo de unos pocos días."
+    m 2dkc "Simplemente notaría un salto temporal de unos pocos días."
 
 # game/script-topics.rpy:4881
 translate spanish monika_back_ups_7c283825:
@@ -1965,7 +1965,7 @@ translate spanish monika_back_ups_7c283825:
 translate spanish monika_back_ups_67ef0869:
 
     # m 2ekd "I won't remember anything that happened between the time you made that backup, and the time you restored it."
-    m 2ekd "No recordaré nada de lo que ocurriera entre el momento en que hiciste esa copia de seguridad y el momento en que la restauraste."
+    m 2ekd "No recordaré nada de lo que haya pasado desde que hagas esa copia de seguridad hasta que la restaures."
 
 # game/script-topics.rpy:4884
 translate spanish monika_back_ups_ca10dff5:
@@ -1995,4 +1995,4 @@ translate spanish monika_murphys_law_90936f8f:
 translate spanish monika_murphys_law_82cfa7db:
 
     # m 3eud "It has many interpretations, but the most common one is: 'Anything that can go wrong will go wrong.'"
-    m 3eud "Tiene muchas interpretaciones, pero la más común es: «Cualquier cosa que pueda salir mal, saldrá mal»."
+    m 3eud "Tiene muchas interpretaciones, pero la más común es: 'Cualquier cosa que pueda salir mal, saldrá mal'."
