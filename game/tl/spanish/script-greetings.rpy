@@ -8093,14 +8093,6 @@ translate spanish strings:
     old "They're already my friend."
     new "Ya es mi compi."
 
-    # game/script-greetings.rpy:4361
-    old "Shadows in the Garden"
-    new "Sombras en el Jardín"
-
-    # game/script-greetings.rpy:4361
-    old " Alone I ask a solemn question,\n What could grow in an unlit garden?\n\n When you return, it feels like heaven,\n Within your light, the cold forgotten.\n\n I will give everything to feel this way,\n Awaiting the one I hold dearest.\n\n Nearest to my heart...\n"
-    new " Sola hago una solemne pregunta,\n ¿Qué podría crecer en un jardín sin luz?\n\n Cuando regresas, se siente como el cielo,\n Dentro de tu luz, el frío olvidado.\n\n Lo daré todo por sentirme así,\n Esperando al que más quiero.\n\n Cercano a mi corazón...\n"
-
     # game/script-greetings.rpy:4729
     old "It's a secret."
     new "Es un secreto."

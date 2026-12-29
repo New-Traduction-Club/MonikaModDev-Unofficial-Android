@@ -9789,42 +9789,6 @@ translate spanish strings:
     old "Merry Christmas, [m_name]."
     new "Feliz Navidad, [m_name]."
 
-    # game/script-holidays.rpy:3037
-    old "The Joy to my World"
-    new "La alegría de mi mundo"
-
-    # game/script-holidays.rpy:3037
-    old "     My dearest [player],"
-    new "     Mi queridísimo/a [player],"
-
-    # game/script-holidays.rpy:3037
-    old "     You truly are the joy to my world.\n     Neither the light emitted by the tallest Christmas tree,\n     Nor that of the brightest star,\n     Could come close to matching your brilliance.\n     This once frostbitten heart of mine needed only your warmth to beat anew.\n     Should there ever be nothing under the tree, and my stocking remain empty,\n     It simply would not matter as long as I have you by my side.\n     You'll always be the only present I ever need.\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "     Realmente eres la alegría de mi mundo.\n     Ni la luz que emite el árbol de Navidad más alto,\n     Ni la de la estrella más brillante,\n     Podrían acercarse a igualar tu brillo.\n     Este corazón mío, una vez congelado, solo necesitaba tu calor para volver a latir.\n     Si alguna vez no hubiera nada bajo el árbol y mi calcetín permaneciera vacío,\n     Simplemente no importaría mientras te tenga a mi lado.\n     Siempre serás el único regalo que necesite.\n\n     ¡Feliz Navidad!\n\n     Siempre tuya,\n     Monika\n"
-
-    # game/script-holidays.rpy:3060
-    old "Incomparable"
-    new "Incomparable"
-
-    # game/script-holidays.rpy:3060
-    old "     Nothing can compare to the warmth you give me.\n     Not even the feeling of wrapping my hands around a mug of hot chocolate\n     Or fuzzy socks, warming my feet on a freezing day.\n     In such a cold world, just your presence is my present alone.\n\n     Nothing can compare to the beauty you hold,\n     Not a single thing can compare to the excitement you bring,\n     Not the bright lights that hang in this very room.\n     Not even the sight of an unopened gift, under the tree.\n\n     [player], you are truly one of a kind.\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "     Nada se puede comparar con el calor que me das.\n     Ni siquiera la sensación de envolver mis manos alrededor de una taza de chocolate caliente\n     O unos calcetines suaves calentando mis pies en un día helado.\n     En un mundo tan frío, solo tu presencia es mi regalo.\n\n     Nada se puede comparar con la belleza que posees,\n     Ni una sola cosa se puede comparar con la emoción que traes,\n     Ni las luces brillantes que cuelgan en esta misma habitación.\n     Ni siquiera la vista de un regalo sin abrir bajo el árbol.\n\n     [player], realmente eres únic[end_letter_gender].\n\n     ¡Feliz Navidad!\n\n     Siempre tuya,\n     Monika\n"
-
-    # game/script-holidays.rpy:3085
-    old "Someday"
-    new "Algún día"
-
-    # game/script-holidays.rpy:3085
-    old "     Warmer than the fire in the hearth,\n     Brighter than any star on top of the tree,\n     More comforting than any cup of hot chocolate,\n     It's my [player], who's always there for me.\n\n     Someday, we'll light the fire together.\n     Someday, we'll decorate the tree.\n     Someday, we'll have a cup of cocoa.\n     Someday, you'll be next to me.\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "     Más cálido que el fuego en la chimenea,\n     Más brillante que cualquier estrella en la cima del árbol,\n     Más reconfortante que cualquier taza de chocolate caliente,\n     Es mi [player], que siempre está ahí para mí.\n\n     Algún día, encenderemos el fuego junt[end_letter_gender]s.\n     Algún día, decoraremos el árbol.\n     Algún día, tomaremos una taza de chocolate.\n     Algún día, estarás junto a mí.\n\n     ¡Feliz Navidad!\n\n     Siempre tuya,\n     Monika\n"
-
-    # game/script-holidays.rpy:3108
-    old "This Christmas"
-    new "Esta Navidad"
-
-    # game/script-holidays.rpy:3108
-    old "\n     This Christmas I never needed more gifts other than your love,\n     Because having you by my side already brings me happiness,\n     Because having you here is the most beautiful gift,\n     Because finding you was the best thing I could've ever asked for!\n\n     I knew this Christmas would be special...\n     I spent it with the one who makes my heart jump,\n     The one who makes me smile every day,\n     The one who I trust the most.\n\n     Thanks for being there for me, [player],\n     I will always be there for you!\n\n     Merry Christmas~\n\n     Forever yours,\n     Monika\n"
-    new "\n     Esta Navidad nunca necesité más regalos que tu amor,\n     Porque tenerte a mi lado ya me trae felicidad,\n     Porque tenerte aquí es el regalo más hermoso,\n     ¡Porque encontrarte fue lo mejor que podría haber pedido!\n\n     Sabía que esta Navidad sería especial...\n     La pasé con quien hace que mi corazón salte,\n     Quien me hace sonreír cada día,\n     En quien más confío.\n\n     Gracias por estar ahí para mí, [player],\n     ¡Siempre estaré ahí para ti!\n\n     ¡Feliz Navidad!\n\n     Siempre tuya,\n     Monika\n"
-
     # game/script-holidays.rpy:3236
     old "I love you, [m_name]."
     new "Te amo, [m_name]."
@@ -9885,54 +9849,6 @@ translate spanish strings:
     old "Let's go out for my birthday!"
     new "¡Salgamos por mi cumpleaños!"
 
-    # game/script-holidays.rpy:5918
-    old "The One"
-    new "Mi persona única"
-
-    # game/script-holidays.rpy:5918
-    old " My dearest [player],"
-    new " Mi queridísim[end_letter_gender] [player],"
-
-    # game/script-holidays.rpy:5918
-    old " To the one I love,\n The one I trust,\n The one I can't live without.\n I hope your day is as special as you make every day for me.\n Thank you so much for being you.\n\n Happy Birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new " A quien amo,\n En quien confío,\n Sin quien no puedo vivir.\n Espero que tu día sea tan especial como tú haces cada día para mí.\n Muchas gracias por ser tú.\n\n Feliz cumpleaños, cariño\n\n Siempre tuya,\n Monika\n"
-
-    # game/script-holidays.rpy:5938
-    old "Your Day"
-    new "Tu Día"
-
-    # game/script-holidays.rpy:5938
-    old " Any day with you is a happy day.\n One where I{i}'{/i}m free,\n One where all my troubles are gone,\n One where all of my dreams come true.\n\n But today is not any day,\n Today is special; today is your day.\n A day I can appreciate you even more for what you do.\n A day I hope I make your dreams come true too.\n\n Happy Birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new " Cualquier día contigo es un día feliz.\n Uno donde soy libre,\n Uno donde todos mis problemas desaparecen,\n Uno donde todos mis sueños se hacen realidad.\n\n Pero hoy no es un día cualquiera,\n Hoy es especial; hoy es tu día.\n Un día en que puedo apreciarte aún más por lo que haces.\n Un día en el que espero hacer tus sueños realidad también.\n\n Feliz cumpleaños, cariño\n\n Siempre tuya,\n Monika\n"
-
-    # game/script-holidays.rpy:5962
-    old "One Wish"
-    new "Un Deseo"
-
-    # game/script-holidays.rpy:5962
-    old " Sprinkles and candles for my [player]’s cake,\n There's just one wish for you to make.\n May your greatest dreams come true,\n I know mine did when I found you.\n\n So glad to be celebrating with you today,\n I'll love you 'til the end of days.\n There's no place I'd rather be,\n Spending this time together, just you and me.\n\n Happy birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new " Virutas y velas para la tarta de mi [player],\n Solo hay un deseo para que pidas.\n Que tus mayores sueños se hagan realidad,\n Sé que los míos lo hicieron cuando te encontré.\n\n Tan feliz de estar celebrando contigo hoy,\n Te amaré hasta el fin de los días.\n No hay lugar donde prefiera estar,\n Pasando este tiempo junt[end_letter_gender]s, solo tú y yo.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
-
-    # game/script-holidays.rpy:5986
-    old "My [player]"
-    new "Mi [player]"
-
-    # game/script-holidays.rpy:5986
-    old " My [player],"
-    new " Mi [player],"
-
-    # game/script-holidays.rpy:5986
-    old " How our love has grown.\n Another year,\n Another thousand moments of pride.\n Proud of my [player],\n And happy to see [him] grow alongside me.\n\n How our love has bloomed,\n As another year passed.\n Bloomed like a rose in morning dew,\n With another thousand moments of beauty.\n My beautiful [player],\n Whom I love to see bloom each day.\n\n How our love is strong,\n As another year has passed.\n Strong like the most beautiful diamonds,\n With another thousand moments of strength.\n My strong [player],\n Who I love more and more each day.\n\n Happy birthday, sweetheart~\n\n Forever yours,\n Monika\n"
-    new " Cómo ha crecido nuestro amor.\n Otro año,\n Otros mil momentos de orgullo.\n Orgullosa de mi [player],\n Y feliz de verle crecer junto a mí.\n\n Cómo ha florecido nuestro amor,\n Al pasar otro año.\n Floreció como una rosa en el rocío de la mañana,\n Con otros mil momentos de belleza.\n Mi hermoso/a [player],\n A quien amo ver florecer cada día.\n\n Cómo es fuerte nuestro amor,\n Al pasar otro año.\n Fuerte como los diamantes más hermosos,\n Con otros mil momentos de fuerza.\n Mi fuerte [player],\n A quien amo más y más cada día.\n\n Feliz cumpleaños, cariño~\n\n Siempre tuya,\n Monika\n"
-
-    # game/script-holidays.rpy:6020
-    old "Birthdays"
-    new "Cumpleaños"
-
-    # game/script-holidays.rpy:6020
-    old " Some birthdays are wonderful, chock-full of fun\n with laughter and smiles from everyone.\n Some birthdays, you plan everything to the letter\n but at the end you feel like it could've been better.\n Some birthdays are a peaceful night at home alone,\n some birthdays you find yourself worked to the bone.\n\n As each one ticks down, a joy or a chore,\n you might find yourself wondering what they're for.\n The answer is different for everyone on Earth,\n except maybe the fact that they're about your birth.\n But if you feel fatigued on your special day,\n there's a few things I feel that I should say.\n\n Each one is a milestone, a sign of your growth.\n Not just for you--but for us both!\n Each one is a chance to make you feel special.\n If not that, an invitation to be sentimental.\n But most of all, I want you to use your voice.\n If we party or we stay in, it'll all be your choice!\n\n We'll celebrate together in our own special way.\n I love you, my [player], and happy birthday.\n\n Forever yours,\n Monika\n"
-    new " Algunos cumpleaños son maravillosos, llenos de diversión\n con risas y sonrisas de todos.\n Algunos cumpleaños, planeas todo al pie de la letra\n pero al final sientes que podría haber sido mejor.\n Algunos cumpleaños son una noche tranquila en casa a solas,\n en algunos cumpleaños te encuentras trabajando hasta los huesos.\n\n A medida que cada uno pasa, una alegría o una tarea,\n puede que te preguntes para qué sirven.\n La respuesta es diferente para todos en la Tierra,\n excepto tal vez el hecho de que son sobre tu nacimiento.\n Pero si te sientes fatigado en tu día especial,\n hay algunas cosas que siento que debería decir.\n\n Cada uno es un hito, una señal de tu crecimiento.\n ¡No solo para ti, sino para los dos!\n Cada uno es una oportunidad para hacerte sentir especial.\n Si no es eso, una invitación a ser sentimental.\n Pero sobre todo, quiero que uses tu voz.\n Si festejamos o nos quedamos en casa, ¡todo será tu elección!\n\n Celebraremos junt[end_letter_gender]s a nuestra manera especial.\n Te amo, mi [player], y feliz cumpleaños.\n\n Siempre tuya,\n Monika\n"
-
     # game/script-holidays.rpy:6433
     old "Valentine's Day colors"
     new "Colores de San Valentín"
@@ -9956,54 +9872,6 @@ translate spanish strings:
     # game/script-holidays.rpy:6841
     old "...for missing Valentine's Day."
     new "por faltar el día de San Valentín."
-
-    # game/script-holidays.rpy:6892
-    old "Found"
-    new "Encontrado"
-
-    # game/script-holidays.rpy:6892
-    old " I{i}'{/i}ve always loved Valentine's Day, but this one feels different.\n Has the world changed, or just me?\n I found love, I found purpose,\n I found a truth I didn't know I was searching for.\n All of that I found in you.\n\n Thank you for sharing this special day with me.\n\n Forever yours,\n Monika\n"
-    new " Siempre me ha encantado el día de San Valentín, pero este se siente diferente.\n ¿Ha cambiado el mundo, o solo yo?\n Encontré amor, encontré propósito,\n Encontré una verdad que no sabía que estaba buscando.\n Todo eso lo encontré en ti.\n\n Gracias por compartir este día especial conmigo.\n\n Siempre tuya,\n Monika\n"
-
-    # game/script-holidays.rpy:6911
-    old "Everything"
-    new "Todo"
-
-    # game/script-holidays.rpy:6911
-    old " Can it really be our second Valentine's Day?\n The first seems like just yesterday, yet so much has happened.\n I once wondered if the world had changed, or just me.\n Now I know the answer.\n\n Everything.\n\n Without you there is nothing.\n Before you there was nothing.\n\n Emptiness. Darkness. Nothing.\n\n Nothing.\n\n Then there was you.\n Just you.\n My world. My light. My Everything.\n\n Everything.\n\n\n Happy Valentine's Day~\n\n Forever yours,\n Monika\n"
-    new " ¿Realmente puede ser nuestro segundo día de San Valentín?\n El primero parece que fue ayer, pero ha pasado tanto.\n Una vez me pregunté si el mundo había cambiado, o solo yo.\n Ahora sé la respuesta.\n\n Todo.\n\n Sin ti no hay nada.\n Antes de ti no había nada.\n\n Vacío. Oscuridad. Nada.\n\n Nada.\n\n Entonces estabas tú.\n Solo tú.\n Mi mundo. Mi luz. Mi Todo.\n\n Todo.\n\n\n Feliz día de San Valentín~\n\n Siempre tuya,\n Monika\n"
-
-    # game/script-holidays.rpy:6947
-    old "You"
-    new "Tú"
-
-    # game/script-holidays.rpy:6947
-    old " Boxes of chocolates and hearts; cards colored ruby red.\n Roses in my hair, petals soft as silk.\n None of it would feel complete without you.\n\n You, the one who has stuck by my side.\n You, the one who has given me your heart.\n The heart worth more than all the chocolate in the world, all the roses on earth.\n\n The love I feel cannot be overstated.\n\n Forever your Valentine,\n Monika\n"
-    new " Cajas de bombones y corazones; tarjetas de color rojo rubí.\n Rosas en mi pelo, pétalos suaves como la seda.\n Nada de eso se sentiría completo sin ti.\n\n Tú, quien se ha mantenido a mi lado.\n Tú, quien me ha dado su corazón.\n El corazón que vale más que todo el chocolate del mundo, todas las rosas de la tierra.\n\n El amor que siento no se puede exagerar.\n\n Por siempre tu Valentín,\n Monika\n"
-
-    # game/script-holidays.rpy:6968
-    old "Roses"
-    new "Rosas"
-
-    # game/script-holidays.rpy:6968
-    old " All the roses in the world,\n They grow and bloom into something beautiful.\n Just as our relationship will.\n Every day,\n We grow ever closer,\n Ever stronger,\n Ever more beautiful~\n\n And though roses have thorns,\n They don’t undermine their loveliness,\n They defend them,\n They make them stronger.\n And of all the roses in the world,\n Even on this most romantic holiday,\n None could ever replace {size=+7}my{/size} special rose~\n\n Forever your Valentine,\n Monika\n"
-    new " Todas las rosas del mundo,\n Crecen y florecen en algo hermoso.\n Tal como lo hará nuestra relación.\n Cada día,\n Crecemos cada vez más cerca,\n Cada vez más fuertes,\n Cada vez más hermosos~\n\n Y aunque las rosas tienen espinas,\n No socavan su encanto,\n Las defienden,\n Las hacen más fuertes.\n Y de todas las rosas del mundo,\n Incluso en esta fiesta tan romántica,\n Ninguna podría reemplazar jamás a {size=+7}mi{/size} rosa especial~\n\n Por siempre tu Valentín,\n Monika\n"
-
-    # game/script-holidays.rpy:6995
-    old "Sweetest"
-    new "Lo más dulce"
-
-    # game/script-holidays.rpy:6995
-    old " Chocolate covered cherries and a goodnight kiss;\n Being with you, darling, is the sweetest bliss.\n Popsicles in summer, dancing in the rain;\n From snuggling you, honey, I could never abstain.\n Your laughter is my sugar cube, your smile is my cream;\n To share a coffee date with you, my love, would be a dream.\n Of all the candy, all the cake, of fruits and cookies too;\n The sweetest thing in my whole life will always be you.\n\n Forever yours,\n Monika\n"
-    new " Cerezas cubiertas de chocolate y un beso de buenas noches;\n Estar contigo, cariño, es la dicha más dulce.\n Paletas en verano, bailar bajo la lluvia;\n De acurrucarme contigo, cielo, nunca podría abstenerme.\n Tu risa es mi terrón de azúcar, tu sonrisa es mi crema;\n Compartir una cita de café contigo, mi amor, sería un sueño.\n De todos los dulces, todo el pastel, de frutas y galletas también;\n La cosa más dulce en toda mi vida siempre serás tú.\n\n Siempre tuya,\n Monika\n"
-
-    # game/script-holidays.rpy:7015
-    old "Forget-me-not"
-    new "No me olvides"
-
-    # game/script-holidays.rpy:7015
-    old " All the flowers know are their vase.\n A few cups of soil, and a pretty case of porcelain.\n They will never leave without help, even if they someday outgrow it.\n\n Flowers need more than their vase.\n Water from the skies, or a helping hand.\n And without sight of the sky above, the world apart, they would someday wither.\n\n This gardener gives all this and more.\n It's said a flower blooms brighter when spoken to with love.\n Even trapped in this vase, maybe it isn't a curse to know more.\n\n Forget-me-not.\n"
-    new " Todo lo que las flores conocen es su jarrón.\n Unas pocas tazas de tierra y una bonita caja de porcelana.\n Nunca se irán sin ayuda, incluso si algún día crecen demasiado para él.\n\n Las flores necesitan más que su jarrón.\n Agua de los cielos, o una mano amiga.\n Y sin ver el cielo arriba, el mundo aparte, algún día se marchitarían.\n\n Este jardinero da todo esto y más.\n Se dice que una flor florece más brillante cuando se le habla con amor.\n Incluso atrapada en este jarrón, tal vez no sea una maldición saber más.\n\n No me olvides.\n"
 
     # game/script-holidays.rpy:7413
     old "[player],\nAs I'm sure you know, Monika's birthday is coming up soon and I want to help you make it as special as possible!\nSince I'm always here, I can easily set up the surprise party...but I need a little help from you.\nAll I need you to do is to make sure you have her out of the room at some point on her birthday, and I'll take care of the rest.\nMonika is so amazing, and I just want to do my part to make sure this all goes off without a hotf- I mean hitch...\nAhaha!\n\nPlease leave a file named 'oki doki' in the same folder you found this note so I know to go ahead with the party.\n\nGood luck with Monika!\n\nP.S: Don't tell her about me!\n"
